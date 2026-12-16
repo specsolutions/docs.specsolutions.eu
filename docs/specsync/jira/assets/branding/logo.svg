@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="188.74812" height="188.67941" viewBox="0 0 150.9985 150.94354">
+  <title>SpecSync</title>
+  <g transform="translate(-5.1841679,-6.2540219)">
+    <circle cx="73.055931" cy="81.725792" r="63.871769" fill="#3da848"/>
+    <circle cx="142.3914" cy="123.25219" r="9.7912693" fill="#3da848"/>
+    <g fill="none" stroke="#000000" stroke-opacity="0.4157" stroke-width="19.58240128" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 50.640126,63.190616 36.359215,80.000008 73.073337,123.29109"/>
+      <path d="M 72.858207,36.590724 109.60001,80.000008 94.04139,98.597011"/>
+    </g>
+    <circle cx="73.10424" cy="123.25219" r="9.7912693" fill="#ffffff"/>
+    <circle cx="101.47241" cy="123.25219" r="9.7912693" fill="#ffffff"/>
+  </g>
+</svg>

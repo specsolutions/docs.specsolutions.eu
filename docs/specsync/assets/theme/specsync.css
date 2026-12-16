@@ -1,0 +1,156 @@
+/* PROTOTYPE: the SpecSync look, following the Spec Solutions design system:
+   one brand green (#3da848, for fields, discs and large type only), green-ink (#2e7d27) for links
+   and small green text, soft dark grey text (ink-soft, #535353), square corners. */
+
+:root {
+  --ss-green: #3da848;
+  --ss-green-ink: #2e7d27;
+  --ss-ink-soft: #535353;
+  --ss-ink-soft-muted: #737373;
+  --ss-ink-deep: #252429;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--ss-green);
+  --md-primary-fg-color--light: var(--ss-green);
+  --md-primary-fg-color--dark: var(--ss-green-ink);
+  --md-accent-fg-color: var(--ss-green-ink);
+  /* hover and current-page grounds: neutral, the brand has no green tints */
+  --md-accent-fg-color--transparent: #0000000d;
+  --md-typeset-color: var(--ss-ink-soft);
+  --md-typeset-a-color: var(--ss-green-ink);
+}
+
+/* dark mode: the brand green itself is readable on the dark ground */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: var(--ss-green);
+  --md-primary-fg-color--light: var(--ss-green);
+  --md-primary-fg-color--dark: var(--ss-green-ink);
+  --md-accent-fg-color: var(--ss-green);
+  --md-accent-fg-color--transparent: #ffffff12;
+  --md-typeset-a-color: var(--ss-green);
+}
+
+/* Hints: GitBook-like, no title bar, the icon of the hint type on the left. */
+.md-typeset .admonition:not(:has(> .admonition-title)) {
+  position: relative;
+  padding-left: 2.4rem;
+}
+.md-typeset .admonition:not(:has(> .admonition-title))::before {
+  content: "";
+  position: absolute;
+  left: 0.8rem;
+  top: 0.75rem;
+  width: 1rem;
+  height: 1rem;
+  background-color: var(--ss-hint-color, #00b8d4);
+  -webkit-mask-image: var(--ss-hint-icon);
+  mask-image: var(--ss-hint-icon);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+.md-typeset .admonition.info { --ss-hint-icon: var(--md-admonition-icon--info); --ss-hint-color: #00b8d4; }
+.md-typeset .admonition.warning { --ss-hint-icon: var(--md-admonition-icon--warning); --ss-hint-color: #ff9100; }
+.md-typeset .admonition.danger { --ss-hint-icon: var(--md-admonition-icon--danger); --ss-hint-color: #ff1744; }
+/* the green hints use the brand's green-ink and a neutral ground (the brand has no green tints) */
+.md-typeset .admonition.tip { --ss-hint-icon: var(--md-admonition-icon--tip); --ss-hint-color: var(--ss-green-ink); }
+.md-typeset .admonition.success { --ss-hint-icon: var(--md-admonition-icon--success); --ss-hint-color: var(--ss-green-ink); }
+.md-typeset .admonition.tip,
+.md-typeset .admonition.success { background-color: var(--md-code-bg-color); }
+[data-md-color-scheme="slate"] .md-typeset .admonition.tip,
+[data-md-color-scheme="slate"] .md-typeset .admonition.success { --ss-hint-color: var(--ss-green); }
+
+/* Circles and squares, nothing in between: rectangles get square corners. */
+.md-typeset .admonition,
+.md-typeset details,
+.md-typeset pre > code,
+.md-typeset code,
+.md-typeset kbd,
+.md-typeset table:not([class]),
+.md-typeset .tabbed-set,
+.md-typeset .tabbed-labels > label,
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li,
+.md-typeset .grid > .card,
+.md-typeset .md-button,
+.md-typeset .md-tag,
+.md-clipboard,
+.md-code__nav,
+.md-consent__form,
+.md-content__button,
+.md-dialog,
+.md-nav__link,
+.md-nav__source,
+.md-pagination > *,
+.md-search__form,
+.md-search__button,
+.md-search__button::after,
+.md-select__inner,
+.md-select__list,
+.md-sidebar--primary,
+.md-sidebar--secondary .md-sidebar__inner,
+.md-sidebar--secondary .md-sidebar-button,
+.md-tooltip,
+.md-tooltip2__inner,
+.md-top {
+  border-radius: 0;
+}
+
+/* Header shortcuts (overrides/partials/shortcuts.html): quiet text links, like GitBook's. */
+.ss-shortcuts {
+  display: flex;
+  flex-shrink: 0;
+  gap: 1.2rem;
+  margin: 0 0.8rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+.ss-shortcuts__link {
+  color: var(--md-default-fg-color--light);
+  white-space: nowrap;
+}
+.ss-shortcuts__link:hover,
+.ss-shortcuts__link:focus {
+  color: var(--md-accent-fg-color);
+}
+.ss-shortcuts__link--active {
+  color: var(--md-accent-fg-color);
+}
+/* only where there is room (the navigation drawer has the same pages); the site name stays whole */
+@media screen and (min-width: 76.25em) {
+  .md-header__title { min-width: 11rem; }
+}
+@media screen and (max-width: 76.2344em) {
+  .ss-shortcuts { display: none; }
+}
+
+/* Product toggle (overrides/partials/product-toggle.html): two square segments, the current
+   product filled with green (green-ink in light mode, for the small white text). */
+.ss-product-toggle {
+  display: flex;
+  flex-shrink: 0;
+  margin: 0 0.4rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  font-size: 0.65rem;
+  font-weight: 500;
+  line-height: 1;
+}
+.ss-product-toggle__item {
+  padding: 0.4rem 0.6rem;
+  white-space: nowrap;
+  color: var(--md-default-fg-color--light);
+}
+a.ss-product-toggle__item:hover,
+a.ss-product-toggle__item:focus {
+  color: var(--md-accent-fg-color);
+  background-color: var(--md-accent-fg-color--transparent);
+}
+.ss-product-toggle__item--current {
+  color: var(--md-default-bg-color);
+  background-color: var(--md-accent-fg-color);
+}
+
+/* Cookie consent: the page stays readable until the visitor chooses (the theme blurs it). */
+.md-consent__overlay { display: none; }

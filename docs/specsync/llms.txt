@@ -1,0 +1,148 @@
+# SpecSync Documentation
+
+> Documentation of SpecSync for Azure DevOps
+
+The same documentation for SpecSync for Jira: https://docs.specsolutions.eu/specsync/jira/llms.txt
+
+## General
+
+- [Introduction to SpecSync for Azure DevOps](<https://docs.specsolutions.eu/specsync/index.md>)
+- [Licensing](<https://docs.specsolutions.eu/specsync/licensing.md>)
+- [Changelog](<https://docs.specsolutions.eu/specsync/changelog.md>)
+- [Release Model and Roadmap](<https://docs.specsolutions.eu/specsync/roadmap.md>)
+- [Downloads](<https://docs.specsolutions.eu/specsync/downloads.md>)
+
+## Getting started
+
+- [Getting started](<https://docs.specsolutions.eu/specsync/getting-started.md>)
+- [Getting started using SpecFlow](<https://docs.specsolutions.eu/specsync/getting-started/getting-started-specflow.md>)
+- [Getting started using Cucumber or other Gherkin-based BDD tool](<https://docs.specsolutions.eu/specsync/getting-started/getting-started-cucumber.md>)
+
+## Installation & Setup
+
+- [Installation & Setup](<https://docs.specsolutions.eu/specsync/installation.md>)
+- [Install as .NET tool](<https://docs.specsolutions.eu/specsync/installation/dotnet-core-tool.md>)
+- [Install as .NET Console App](<https://docs.specsolutions.eu/specsync/installation/dotnet-console.md>)
+- [Install as native binaries](<https://docs.specsolutions.eu/specsync/installation/native-binaries.md>)
+- [Install as Docker image](<https://docs.specsolutions.eu/specsync/installation/docker-image.md>)
+- [Verify the downloaded packages](<https://docs.specsolutions.eu/specsync/installation/verifying-downloads.md>)
+- [Setup and Configure](<https://docs.specsolutions.eu/specsync/installation/setup-and-configure.md>)
+
+## Features
+
+- [Features](<https://docs.specsolutions.eu/specsync/features.md>)
+- [Push features](<https://docs.specsolutions.eu/specsync/features/push-features.md>)
+- [Pushing scenario changes to Test Cases](<https://docs.specsolutions.eu/specsync/features/push-features/pushing-scenario-changes-to-test-cases.md>)
+- [Configuring the format of the synchronized test cases](<https://docs.specsolutions.eu/specsync/features/push-features/configuring-the-format-of-the-synchronized-test-cases.md>)
+- [Synchronizing Scenario Outlines](<https://docs.specsolutions.eu/specsync/features/push-features/synchronizing-scenario-outlines.md>)
+- [Add new Test Cases to an Area or an Iteration](<https://docs.specsolutions.eu/specsync/features/push-features/add-new-test-cases-to-an-area-or-an-iteration.md>)
+- [Mark Test Cases as Automated](<https://docs.specsolutions.eu/specsync/features/push-features/mark-test-cases-as-automated.md>)
+- [Setting Test Case state on change](<https://docs.specsolutions.eu/specsync/features/push-features/setting-test-case-state-on-change.md>)
+- [Update Test Case fields](<https://docs.specsolutions.eu/specsync/features/push-features/update-test-case-fields.md>)
+- [Attach files to Test Cases using tags](<https://docs.specsolutions.eu/specsync/features/push-features/attach-files.md>)
+- [Customization: Setting Test Case fields with default values](<https://docs.specsolutions.eu/specsync/features/push-features/customization-setting-test-case-fields-with-default-values.md>)
+- [Customization: Update custom Test Case fields on push](<https://docs.specsolutions.eu/specsync/features/push-features/customization-update-custom-test-case-fields-on-push.md>)
+- [Customization: Ignoring marked Test Case steps](<https://docs.specsolutions.eu/specsync/features/push-features/customization-ignoring-marked-test-case-steps.md>)
+- [Customization: Ignoring Test Case Tags](<https://docs.specsolutions.eu/specsync/features/push-features/customization-ignoring-test-case-tags.md>)
+- [Customization: Ignore non-supported local tags](<https://docs.specsolutions.eu/specsync/features/push-features/customization-ignore-non-supported-local-tags.md>)
+- [Customization: Mapping tags](<https://docs.specsolutions.eu/specsync/features/push-features/customization-mapping-tags.md>)
+- [Customization: Synchronizing scenarios from feature branches](<https://docs.specsolutions.eu/specsync/features/push-features/customization-support-synchronizing-scenarios-from-a-branch.md>)
+- [Customization: Reset Test Case state after change](<https://docs.specsolutions.eu/specsync/features/push-features/customization-reset-test-case-state-after-change.md>)
+- [Customization: Automatically link changed Test Cases](<https://docs.specsolutions.eu/specsync/features/push-features/customization-automatically-link-changed-test-cases.md>)
+- [Customization: Synchronize linked artifact titles](<https://docs.specsolutions.eu/specsync/features/push-features/customization-sync-linked-artifact-titles.md>)
+- [Customization: Add Test Cases to Suites](<https://docs.specsolutions.eu/specsync/features/push-features/customization-add-test-cases-to-suites.md>)
+- [Customization: Requirement Synchronization](<https://docs.specsolutions.eu/specsync/features/push-features/customization-requirement-synchronization.md>)
+- [Customization: Do not synchronize title](<https://docs.specsolutions.eu/specsync/features/push-features/customization-do-not-synchronize-title.md>)
+- [Customization: Additional steps](<https://docs.specsolutions.eu/specsync/features/push-features/customization-additional-steps.md>)
+- [Pull features](<https://docs.specsolutions.eu/specsync/features/pull-features.md>)
+- [Pulling Test Case changes to local scenarios](<https://docs.specsolutions.eu/specsync/features/pull-features/two-way-synchronization.md>)
+- [Common synchronization features](<https://docs.specsolutions.eu/specsync/features/common-synchronization-features.md>)
+- [Configuration key](<https://docs.specsolutions.eu/specsync/features/common-synchronization-features/configuration-key.md>)
+- [Remote scope](<https://docs.specsolutions.eu/specsync/features/common-synchronization-features/remote-scope.md>)
+- [Linking Work Items using tags](<https://docs.specsolutions.eu/specsync/features/common-synchronization-features/linking-work-items-with-tags.md>)
+- [Synchronizing Test Case hierarchies using Test Suites](<https://docs.specsolutions.eu/specsync/features/common-synchronization-features/synchronizing-test-case-hierarchies.md>)
+- [Include synchronized Test Cases to a Test Suite (deprecated)](<https://docs.specsolutions.eu/specsync/features/common-synchronization-features/group-synchronized-test-cases-to-a-test-suite.md>)
+- [Excluding scenarios from synchronization](<https://docs.specsolutions.eu/specsync/features/common-synchronization-features/excluding-scenarios-from-synchronization.md>)
+- [Synchronization conflict resolution](<https://docs.specsolutions.eu/specsync/features/common-synchronization-features/synchronization-conflict-resolution.md>)
+- [Re-link scenarios to new Test Cases](<https://docs.specsolutions.eu/specsync/features/common-synchronization-features/re-link-scenarios.md>)
+- [Test result publishing features](<https://docs.specsolutions.eu/specsync/features/test-result-publishing-features.md>)
+- [Publishing test result files](<https://docs.specsolutions.eu/specsync/features/test-result-publishing-features/publishing-test-result-files.md>)
+- [Support for Azure DevOps Test Plan / Test Suite based test execution](<https://docs.specsolutions.eu/specsync/features/test-result-publishing-features/support-for-azure-devops-test-plan-test-suite-based-test-execution.md>)
+- [Customization: Publishing test results to multiple Test Suites](<https://docs.specsolutions.eu/specsync/features/test-result-publishing-features/customization-publishing-test-results-to-multiple-test-suite.md>)
+- [General features](<https://docs.specsolutions.eu/specsync/features/general-features.md>)
+- [Azure DevOps authentication options](<https://docs.specsolutions.eu/specsync/features/general-features/server-authentication-options.md>)
+- [Configuration file](<https://docs.specsolutions.eu/specsync/features/general-features/configuration-file.md>)
+- [Hierarchical configuration files](<https://docs.specsolutions.eu/specsync/features/general-features/hierarchical-configuration-files.md>)
+- [Local test case conditions](<https://docs.specsolutions.eu/specsync/features/general-features/local-test-case-conditions.md>)
+- [Configuration wizards](<https://docs.specsolutions.eu/specsync/features/general-features/configuration-wizards.md>)
+- [SpecSync plugins](<https://docs.specsolutions.eu/specsync/features/general-features/specsync-plugins.md>)
+- [SpecSync Feed](<https://docs.specsolutions.eu/specsync/features/general-features/specsync-feed.md>)
+- [Customizations](<https://docs.specsolutions.eu/specsync/features/customizations.md>)
+- [Plugin list](<https://docs.specsolutions.eu/specsync/features/plugin-list.md>)
+
+## Guides
+
+- [Guides](<https://docs.specsolutions.eu/specsync/important-concepts.md>)
+- [What is my Azure DevOps project URL?](<https://docs.specsolutions.eu/specsync/important-concepts/what-is-my-server-url.md>)
+- [How to define the local feature-set to be synchronized](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-define-the-local-feature-set-to-be-synchronized.md>)
+- [Filters and scopes](<https://docs.specsolutions.eu/specsync/important-concepts/filters-and-scopes.md>)
+- [How to synchronize automated test cases](<https://docs.specsolutions.eu/specsync/important-concepts/synchronizing-automated-test-cases.md>)
+- [How to use SpecSync from build or release pipeline](<https://docs.specsolutions.eu/specsync/important-concepts/synchronizing-test-cases-from-build.md>)
+- [How to publish test results from pipelines using the VSTest task](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-publish-test-results-from-pipelines-using-the-vstest-task.md>)
+- [How to use the SpecSync Azure DevOps pipeline tasks](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-use-the-pipeline-tasks.md>)
+- [How to enable command line completion](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-enable-command-line-completion.md>)
+- [How to link GitHub pull requests](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-link-github-pull-requests.md>)
+- [How to upgrade to a newer version of SpecSync](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-upgrade-specsync.md>)
+- [How to attach files to test results](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-attach-files-to-test-results.md>)
+- [Using SpecSync with SpecFlow+](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-specflow-plus.md>)
+- [Using SpecSync with Cucumber](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-cucumber.md>)
+- [Using SpecSync with Cypress](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-cypress.md>)
+- [Using SpecSync with Postman](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-postman.md>)
+- [Using SpecSync with TestNG](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-testng.md>)
+- [Using SpecSync on macOS or Linux](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-on-osxlinux-page.md>)
+- [Using SpecSync inside a Docker container](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-inside-a-docker-container.md>)
+- [How to handle Test Cases of multiple parallel application releases](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-handle-test-cases-of-multiple-parallel-application-releases.md>)
+- [Migrating from SpecSync v3 to v5](<https://docs.specsolutions.eu/specsync/important-concepts/migrating-from-specsync-v3-to-v5.md>)
+- [Migrating from SpecSync v2 to v3](<https://docs.specsolutions.eu/specsync/important-concepts/migrating-from-specsync-v2-to-v3.md>)
+- [Migrating from SpecSync v1 to v2](<https://docs.specsolutions.eu/specsync/important-concepts/migrating-from-specsync-v1.md>)
+
+## Reference
+
+- [Command line reference](<https://docs.specsolutions.eu/specsync/reference/command-line-reference.md>)
+- [init](<https://docs.specsolutions.eu/specsync/reference/command-line-reference/init-command.md>)
+- [upgrade](<https://docs.specsolutions.eu/specsync/reference/command-line-reference/upgrade-command.md>)
+- [push](<https://docs.specsolutions.eu/specsync/reference/command-line-reference/push-command.md>)
+- [pull](<https://docs.specsolutions.eu/specsync/reference/command-line-reference/pull-command.md>)
+- [publish-test-results](<https://docs.specsolutions.eu/specsync/reference/command-line-reference/publish-test-results-command.md>)
+- [re-link](<https://docs.specsolutions.eu/specsync/reference/command-line-reference/re-link-command.md>)
+- [version](<https://docs.specsolutions.eu/specsync/reference/command-line-reference/version-command.md>)
+- [Configuration reference](<https://docs.specsolutions.eu/specsync/reference/configuration.md>): Settings: `compatibilityVersion`, `configurationKey`, `toolSettings`, `local`, `remote`, `synchronization`, `hierarchies`, `publishTestResults`, `specFlow`, `reqnroll`, `customizations`
+- [toolSettings](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-toolsettings.md>): Settings: `licensePath`, `license`, `acceptTemporaryExtensionTermsFor`, `disableStats`, `outputLevel`, `ignoreParentConfig`, `parentConfig`, `plugins`, `allowDownloadingThirdPartyPlugins`, `pluginCacheFolder`, `disablePluginCache`, `evaluationMode`, `forceProcessingRemovalsOnFilter`, `treatWarningsAsErrors`, `suppressWarnings`, `feedMessages`, `logFile`, `packageId`, `packageVersion`, `packageSource`, `assemblyPath`, `parameters`
+- [local](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-local.md>): Settings: `projectType`, `projectFilePath`, `folder`, `condition`, `sourceFiles`, `defaultDocumentLanguage`
+- [remote](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-remote.md>): Settings: `projectUrl`, `authenticationMethod`, `user`, `password`, `tenantId`, `authenticationCertificateThumbprint`, `securityProtocol`, `ignoreCertificateErrorsForThumbprint`, `azureDevOps`, `azureDevOps/testCaseWorkItemName`, `azureDevOps/testSuiteWorkItemName`, `azureDevOps/testsRelationName`, `azureDevOps/relatedRelationName`, `azureDevOps/testPlanWorkItemName`, `scope`, `scope/type`, `scope/testSuite`, `scope/testSuite/titleSearch`, `scope/testSuite/id`, `scope/testSuite/path`, `scope/testSuite/testPlan`
+- [knownRemotes](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-knownremotes.md>): Settings: `projectUrl`, `authenticationMethod`, `user`, `password`, `tenantId`, `authenticationCertificateThumbprint`, `securityProtocol`, `ignoreCertificateErrorsForThumbprint`
+- [synchronization](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization.md>): Settings: `tagPrefixSeparators`, `testCaseTagPrefix`, `linkLabelSeparator`, `disableLocalChanges`, `pull`, `push`, `automation`, `state`, `areaPath`, `iterationPath`, `links`, `format`, `attachments`, `fieldUpdates`
+- [push](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-push.md>): Settings: `conflictResolution`, `configurationConflictResolution`
+- [pull](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-pull.md>): Settings: `enabled`, `enableCreatingNewLocalTestCases`, `conflictResolution`
+- [automation](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-automation.md>): Settings: `enabled`, `condition`, `automatedTestType`, `automatedTestStorage`, `testExecutionStrategy`
+- [state](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-state.md>): Settings: `setValueOnChangeTo`, `condition`
+- [areaPath](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-areapath.md>): Settings: `mode`, `value`
+- [iterationPath](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-iterationpath.md>): Settings: `mode`, `value`
+- [links](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-links.md>): Settings: `targetType`, `tagPrefix`, `relationship`, `linkTemplate`, `disableTracking`
+- [attachments](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-attachments.md>): Settings: `enabled`, `tagPrefixes`, `baseFolder`
+- [format](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-format.md>): Settings: `useExpectedResult`, `emptyActionValue`, `emptyExpectedResultValue`, `syncDataTableAsText`, `prefixBackgroundSteps`, `prefixTitle`, `showParameterListStep`, `normalizeRepeatingStepKeywords`
+- [fieldUpdates](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-synchronization/configuration-synchronization-fieldupdates.md>): Settings: `update`, `condition`, `value`, `removeMatchingTags`, `conditionalValue`, `conditionalValue/otherwise`
+- [hierarchies](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-hierarchies.md>): Settings: `name`, `type`, `root`, `root/titleSearch`, `root/id`, `root/path`, `root/testPlan`, `onAdditionalNodes`, `onAdditionalTestCases`, `condition`, `skipFolderPrefix`, `nodes`, `nodes[]/path`, `nodes[]/condition`, `node`, `node/titleSearch`, `node/id`, `node/path`, `node/testPlan`, `levels`, `levels[]/condition`, `levels[]/name`, `levels[]/conditionalName`, `levels[]/conditionalName/otherwise`, `levels[]/onNotMatching`, `levels[]/nameForNotMatching`, `tagPrefix`, `disableUnderscoreTransformation`
+- [publishTestResults](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-publishtestresults.md>): Settings: `testConfiguration`, `testConfiguration/name`, `testConfiguration/id`, `testResult`, `testResult/resultFormat`, `testResult/sources`, `testResult/sources[]/value`, `testResult/sources[]/baseFolder`, `treatInconclusiveAs`, `publishEmptyResults`, `publishAttachmentsForPassingTests`, `includeNotExecutedTests`, `flakyTestOutcome`, `onTestPointMissing`, `testRunSettings`, `testRunSettings/name`, `testRunSettings/comment`, `testRunSettings/runType`, `testResultSettings`, `testResultSettings/comment`, `testSuite`, `testSuite/titleSearch`, `testSuite/id`, `testSuite/path`, `testSuite/testPlan`, `hierarchies`
+- [specFlow](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-specflow.md>): Settings: `scenarioOutlineAutomationWrappers`, `wrapperMethodPrefix`, `wrapperMethodCategory`
+- [reqnroll](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-reqnroll.md>): Settings: `scenarioOutlineAutomationWrappers`, `wrapperMethodPrefix`, `wrapperMethodCategory`
+- [customizations](<https://docs.specsolutions.eu/specsync/reference/configuration/configuration-customizations.md>): Settings: `branchTag`, `fieldDefaults`, `ignoreTestCaseSteps`, `ignoreTestCaseTags`, `ignoreNotSupportedLocalTags`, `multiSuitePublishTestResults`, `tagTextMapTransformation`, `resetTestCaseState`, `linkOnChange`, `synchronizeLinkedResourceTitles`, `doNotSynchronizeTitle`, `requirementSynchronization`, `additionalSteps`, `enabled`, `defaultValues`, `updates`, `ignoredPrefixes`, `tags`, `supportedTags`, `notSupportedTags`, `textMap`, `testPlan`, `suites`, `suites[]/titleSearch`, `suites[]/id`, `suites[]/path`, `suites[]/testPlan`, `includeSubSuites`, `publishToAllSuites`, `publishToRequirementBasedTestSuites`, `linkTagPrefixes`, `state`, `condition`, `requirements`, `requirements[]/targetType`, `requirements[]/condition`, `requirements[]/tagPrefix`, `requirements[]/source`, `requirements[]/acceptanceCriteriaSeparator`, `requirements[]/linkFolderTests`, `requirements[]/linkContainerTests`, `requirements[]/branchTagPrefix`, `requirements[]/links`, `requirements[]/fieldUpdates`, `requirements[]/linkOnChange`, `requirements[]/linkOnChange/enabled`, `requirements[]/linkOnChange/links`, `requirements[]/linkOnChange/links[]/targetId`, `requirements[]/linkOnChange/links[]/relationship`, `requirements[]/linkOnChange/links[]/linkTemplate`, `requirements[]/linkOnChange/links[]/targetType`, `testSuites[]/name`, `testSuites[]/id`, `testSuites[]/path`, `testSuites[]/testPlan`, `testSuites[]/condition`, `prefix`, `links`, `links[]/targetId`, `links[]/relationship`, `links[]/linkTemplate`, `links[]/targetType`, `rules`, `rules[]/position`, `rules[]/condition`, `rules[]/step`, `rules[]/isOutcomeStep`
+- [Compatibility](<https://docs.specsolutions.eu/specsync/reference/compatibility.md>)
+- [Older versions](<https://docs.specsolutions.eu/specsync/reference/older-versions.md>)
+
+## Contact
+
+- [SpecSync Support](<https://docs.specsolutions.eu/specsync/contact/specsync-support.md>)
+- [Troubleshooting](<https://docs.specsolutions.eu/specsync/contact/troubleshooting.md>)
+- [FAQ](<https://docs.specsolutions.eu/specsync/contact/faq.md>)
+- [Security](<https://docs.specsolutions.eu/specsync/contact/security.md>)

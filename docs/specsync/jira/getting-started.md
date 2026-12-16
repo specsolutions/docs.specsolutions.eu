@@ -1,0 +1,8 @@
+# Getting started
+
+SpecSync for Jira synchronizes the scenarios of a BDD (e.g. SpecFlow or Cucumber) project with the test cases of a Jira project. For the supported Jira versions, please check the [Compatibility](<https://docs.specsolutions.eu/specsync/jira/reference/compatibility.md>) list.
+
+The necessary steps are slightly different depending on whether you use SpecSync with SpecFlow (.NET) or with other Gherkin-based BDD tools, like Cucumber. Please follow the guide for your context.
+
+- [Getting started using SpecFlow](<https://docs.specsolutions.eu/specsync/jira/getting-started/getting-started-specflow.md>)
+- [Getting started using Cucumber or other Gherkin-based BDD tool](<https://docs.specsolutions.eu/specsync/jira/getting-started/getting-started-cucumber.md>) or a complete reference for the installation and setup options, please check the [Installation & Setup](<https://docs.specsolutions.eu/specsync/jira/installation.md>) page.

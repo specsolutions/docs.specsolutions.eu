@@ -1,0 +1,125 @@
+# SpecSync Documentation
+
+> Documentation of SpecSync for Jira
+
+The same documentation for SpecSync for Azure DevOps: https://docs.specsolutions.eu/specsync/llms.txt
+
+## General
+
+- [Introduction to SpecSync for Jira](<https://docs.specsolutions.eu/specsync/jira/index.md>)
+- [Licensing](<https://docs.specsolutions.eu/specsync/jira/licensing.md>)
+- [Changelog](<https://docs.specsolutions.eu/specsync/jira/changelog.md>)
+- [Release Model and Roadmap](<https://docs.specsolutions.eu/specsync/jira/roadmap.md>)
+- [Downloads](<https://docs.specsolutions.eu/specsync/jira/downloads.md>)
+
+## Getting started
+
+- [Getting started](<https://docs.specsolutions.eu/specsync/jira/getting-started.md>)
+- [Getting started using SpecFlow](<https://docs.specsolutions.eu/specsync/jira/getting-started/getting-started-specflow.md>)
+- [Getting started using Cucumber or other Gherkin-based BDD tool](<https://docs.specsolutions.eu/specsync/jira/getting-started/getting-started-cucumber.md>)
+
+## Installation & Setup
+
+- [Installation & Setup](<https://docs.specsolutions.eu/specsync/jira/installation.md>)
+- [Install as .NET tool](<https://docs.specsolutions.eu/specsync/jira/installation/dotnet-core-tool.md>)
+- [Install as .NET Console App](<https://docs.specsolutions.eu/specsync/jira/installation/dotnet-console.md>)
+- [Install as native binaries](<https://docs.specsolutions.eu/specsync/jira/installation/native-binaries.md>)
+- [Install as Docker image](<https://docs.specsolutions.eu/specsync/jira/installation/docker-image.md>)
+- [Verify the downloaded packages](<https://docs.specsolutions.eu/specsync/jira/installation/verifying-downloads.md>)
+- [Setup and Configure](<https://docs.specsolutions.eu/specsync/jira/installation/setup-and-configure.md>)
+
+## Features
+
+- [Features](<https://docs.specsolutions.eu/specsync/jira/features.md>)
+- [Push features](<https://docs.specsolutions.eu/specsync/jira/features/push-features.md>)
+- [Pushing scenario changes to Test Cases](<https://docs.specsolutions.eu/specsync/jira/features/push-features/pushing-scenario-changes-to-test-cases.md>)
+- [Configuring the format of the synchronized test cases](<https://docs.specsolutions.eu/specsync/jira/features/push-features/configuring-the-format-of-the-synchronized-test-cases.md>)
+- [Synchronizing Scenario Outlines](<https://docs.specsolutions.eu/specsync/jira/features/push-features/synchronizing-scenario-outlines.md>)
+- [Update Test Case fields](<https://docs.specsolutions.eu/specsync/jira/features/push-features/update-test-case-fields.md>)
+- [Attach files to Test Cases using tags](<https://docs.specsolutions.eu/specsync/jira/features/push-features/attach-files.md>)
+- [Customization: Setting Test Case fields with default values](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-setting-test-case-fields-with-default-values.md>)
+- [Customization: Update custom Test Case fields on push](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-update-custom-test-case-fields-on-push.md>)
+- [Customization: Ignoring marked Test Case steps](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-ignoring-marked-test-case-steps.md>)
+- [Customization: Ignoring Test Case Tags](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-ignoring-test-case-tags.md>)
+- [Customization: Ignore non-supported local tags](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-ignore-non-supported-local-tags.md>)
+- [Customization: Mapping tags](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-mapping-tags.md>)
+- [Customization: Synchronizing scenarios from feature branches](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-support-synchronizing-scenarios-from-a-branch.md>)
+- [Customization: Automatically link changed Test Cases](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-automatically-link-changed-test-cases.md>)
+- [Customization: Synchronize linked artifact titles](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-sync-linked-artifact-titles.md>)
+- [Customization: Do not synchronize title](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-do-not-synchronize-title.md>)
+- [Customization: Additional steps](<https://docs.specsolutions.eu/specsync/jira/features/push-features/customization-additional-steps.md>)
+- [Pull features](<https://docs.specsolutions.eu/specsync/jira/features/pull-features.md>)
+- [Pulling Test Case changes to local scenarios](<https://docs.specsolutions.eu/specsync/jira/features/pull-features/two-way-synchronization.md>)
+- [Common synchronization features](<https://docs.specsolutions.eu/specsync/jira/features/common-synchronization-features.md>)
+- [Configuration key](<https://docs.specsolutions.eu/specsync/jira/features/common-synchronization-features/configuration-key.md>)
+- [Remote scope](<https://docs.specsolutions.eu/specsync/jira/features/common-synchronization-features/remote-scope.md>)
+- [Linking Work Items using tags](<https://docs.specsolutions.eu/specsync/jira/features/common-synchronization-features/linking-work-items-with-tags.md>)
+- [Synchronizing Test Case hierarchies](<https://docs.specsolutions.eu/specsync/jira/features/common-synchronization-features/synchronizing-test-case-hierarchies.md>)
+- [Excluding scenarios from synchronization](<https://docs.specsolutions.eu/specsync/jira/features/common-synchronization-features/excluding-scenarios-from-synchronization.md>)
+- [Synchronization conflict resolution](<https://docs.specsolutions.eu/specsync/jira/features/common-synchronization-features/synchronization-conflict-resolution.md>)
+- [Test result publishing features](<https://docs.specsolutions.eu/specsync/jira/features/test-result-publishing-features.md>)
+- [Publishing test result files](<https://docs.specsolutions.eu/specsync/jira/features/test-result-publishing-features/publishing-test-result-files.md>)
+- [General features](<https://docs.specsolutions.eu/specsync/jira/features/general-features.md>)
+- [Jira authentication options](<https://docs.specsolutions.eu/specsync/jira/features/general-features/server-authentication-options.md>)
+- [Configuration file](<https://docs.specsolutions.eu/specsync/jira/features/general-features/configuration-file.md>)
+- [Hierarchical configuration files](<https://docs.specsolutions.eu/specsync/jira/features/general-features/hierarchical-configuration-files.md>)
+- [Local test case conditions](<https://docs.specsolutions.eu/specsync/jira/features/general-features/local-test-case-conditions.md>)
+- [Configuration wizards](<https://docs.specsolutions.eu/specsync/jira/features/general-features/configuration-wizards.md>)
+- [SpecSync plugins](<https://docs.specsolutions.eu/specsync/jira/features/general-features/specsync-plugins.md>)
+- [SpecSync Feed](<https://docs.specsolutions.eu/specsync/jira/features/general-features/specsync-feed.md>)
+- [Customizations](<https://docs.specsolutions.eu/specsync/jira/features/customizations.md>)
+- [Plugin list](<https://docs.specsolutions.eu/specsync/jira/features/plugin-list.md>)
+
+## Guides
+
+- [Guides](<https://docs.specsolutions.eu/specsync/jira/important-concepts.md>)
+- [What is my Jira server URL?](<https://docs.specsolutions.eu/specsync/jira/important-concepts/what-is-my-server-url.md>)
+- [Jira Test Case Management (TCM) solution](<https://docs.specsolutions.eu/specsync/jira/important-concepts/jira-test-case-management-solutions.md>)
+- [How to define the local feature-set to be synchronized](<https://docs.specsolutions.eu/specsync/jira/important-concepts/how-to-define-the-local-feature-set-to-be-synchronized.md>)
+- [Filters and scopes](<https://docs.specsolutions.eu/specsync/jira/important-concepts/filters-and-scopes.md>)
+- [How to use SpecSync from build or release pipeline](<https://docs.specsolutions.eu/specsync/jira/important-concepts/synchronizing-test-cases-from-build.md>)
+- [How to enable command line completion](<https://docs.specsolutions.eu/specsync/jira/important-concepts/how-to-enable-command-line-completion.md>)
+- [How to upgrade to a newer version of SpecSync](<https://docs.specsolutions.eu/specsync/jira/important-concepts/how-to-upgrade-specsync.md>)
+- [How to attach files to test results](<https://docs.specsolutions.eu/specsync/jira/important-concepts/how-to-attach-files-to-test-results.md>)
+- [Using SpecSync with Cucumber](<https://docs.specsolutions.eu/specsync/jira/important-concepts/using-specsync-with-cucumber.md>)
+- [Using SpecSync with Cypress](<https://docs.specsolutions.eu/specsync/jira/important-concepts/using-specsync-with-cypress.md>)
+- [Using SpecSync with Postman](<https://docs.specsolutions.eu/specsync/jira/important-concepts/using-specsync-with-postman.md>)
+- [Using SpecSync with TestNG](<https://docs.specsolutions.eu/specsync/jira/important-concepts/using-specsync-with-testng.md>)
+- [Using SpecSync on macOS or Linux](<https://docs.specsolutions.eu/specsync/jira/important-concepts/using-specsync-on-osxlinux-page.md>)
+- [Using SpecSync inside a Docker container](<https://docs.specsolutions.eu/specsync/jira/important-concepts/using-specsync-inside-a-docker-container.md>)
+- [Migrating from SpecSync v1 to v5](<https://docs.specsolutions.eu/specsync/jira/important-concepts/migrating-from-specsync-v3-to-v5.md>)
+
+## Reference
+
+- [Command line reference](<https://docs.specsolutions.eu/specsync/jira/reference/command-line-reference.md>)
+- [init](<https://docs.specsolutions.eu/specsync/jira/reference/command-line-reference/init-command.md>)
+- [upgrade](<https://docs.specsolutions.eu/specsync/jira/reference/command-line-reference/upgrade-command.md>)
+- [push](<https://docs.specsolutions.eu/specsync/jira/reference/command-line-reference/push-command.md>)
+- [pull](<https://docs.specsolutions.eu/specsync/jira/reference/command-line-reference/pull-command.md>)
+- [publish-test-results](<https://docs.specsolutions.eu/specsync/jira/reference/command-line-reference/publish-test-results-command.md>)
+- [version](<https://docs.specsolutions.eu/specsync/jira/reference/command-line-reference/version-command.md>)
+- [Configuration reference](<https://docs.specsolutions.eu/specsync/jira/reference/configuration.md>): Settings: `compatibilityVersion`, `configurationKey`, `toolSettings`, `local`, `remote`, `synchronization`, `publishTestResults`, `customizations`, `jira`
+- [toolSettings](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-toolsettings.md>): Settings: `licensePath`, `license`, `acceptTemporaryExtensionTermsFor`, `disableStats`, `outputLevel`, `ignoreParentConfig`, `parentConfig`, `plugins`, `allowDownloadingThirdPartyPlugins`, `pluginCacheFolder`, `disablePluginCache`, `evaluationMode`, `forceProcessingRemovalsOnFilter`, `treatWarningsAsErrors`, `suppressWarnings`, `feedMessages`, `logFile`, `packageId`, `packageVersion`, `packageSource`, `assemblyPath`, `parameters`
+- [local](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-local.md>): Settings: `projectType`, `projectFilePath`, `folder`, `condition`, `sourceFiles`, `defaultDocumentLanguage`
+- [remote](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-remote.md>): Settings: `serverUrl`, `project`, `authenticationMethod`, `user`, `password`, `securityProtocol`, `ignoreCertificateErrorsForThumbprint`, `scope`, `scope/type`
+- [jira](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-jira.md>): Settings: `tcmSolution`, `jiraProduct`, `testCaseIssueType`, `testCaseIssueType/id`, `testCaseIssueType/name`, `customStepsField`, `customStepsField/field`, `customStepsField/field/id`, `customStepsField/field/name`, `testsLinkName`, `relatedLinkName`
+- [knownRemotes](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-knownremotes.md>): Settings: `projectUrl`, `serverUrl`, `project`, `authenticationMethod`, `user`, `password`, `securityProtocol`, `ignoreCertificateErrorsForThumbprint`
+- [synchronization](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-synchronization.md>): Settings: `tagPrefixSeparators`, `testCaseTagPrefix`, `linkLabelSeparator`, `disableLocalChanges`, `pull`, `push`, `links`, `format`, `fieldUpdates`
+- [push](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-synchronization/configuration-synchronization-push.md>): Settings: `conflictResolution`, `configurationConflictResolution`
+- [pull](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-synchronization/configuration-synchronization-pull.md>): Settings: `enabled`, `enableCreatingNewLocalTestCases`, `conflictResolution`
+- [links](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-synchronization/configuration-synchronization-links.md>): Settings: `targetType`, `tagPrefix`, `relationship`, `linkTemplate`, `disableTracking`
+- [attachments](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-synchronization/configuration-synchronization-attachments.md>)
+- [format](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-synchronization/configuration-synchronization-format.md>): Settings: `prefixBackgroundSteps`, `prefixTitle`, `normalizeRepeatingStepKeywords`
+- [fieldUpdates](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-synchronization/configuration-synchronization-fieldupdates.md>): Settings: `update`, `condition`, `value`, `removeMatchingTags`, `conditionalValue`, `conditionalValue/otherwise`
+- [hierarchies](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-hierarchies.md>)
+- [publishTestResults](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-publishtestresults.md>): Settings: `testResult`, `testResult/resultFormat`, `testResult/sources`, `testResult/sources[]/value`, `testResult/sources[]/baseFolder`, `treatInconclusiveAs`, `publishEmptyResults`, `publishAttachmentsForPassingTests`, `includeNotExecutedTests`, `flakyTestOutcome`, `onTestPointMissing`, `testRunSettings`, `testRunSettings/name`, `testRunSettings/description`, `testRunSettings/iteration`, `testRunSettings/folder`, `testRunSettings/version`, `testResultSettings`, `testResultSettings/comment`, `testResultSettings/environment`, `testResultSettings/iteration`, `testResultSettings/version`
+- [customizations](<https://docs.specsolutions.eu/specsync/jira/reference/configuration/configuration-customizations.md>): Settings: `branchTag`, `fieldDefaults`, `ignoreTestCaseSteps`, `ignoreTestCaseTags`, `ignoreNotSupportedLocalTags`, `tagTextMapTransformation`, `linkOnChange`, `synchronizeLinkedResourceTitles`, `doNotSynchronizeTitle`, `additionalSteps`, `enabled`, `defaultValues`, `updates`, `ignoredPrefixes`, `tags`, `supportedTags`, `notSupportedTags`, `textMap`, `prefix`, `links`, `links[]/targetId`, `links[]/relationship`, `links[]/linkTemplate`, `links[]/targetType`, `linkTagPrefixes`, `rules`, `rules[]/position`, `rules[]/condition`, `rules[]/step`, `rules[]/isOutcomeStep`
+- [Compatibility](<https://docs.specsolutions.eu/specsync/jira/reference/compatibility.md>)
+- [Older versions](<https://docs.specsolutions.eu/specsync/jira/reference/older-versions.md>)
+
+## Contact
+
+- [SpecSync Support](<https://docs.specsolutions.eu/specsync/jira/contact/specsync-support.md>)
+- [Troubleshooting](<https://docs.specsolutions.eu/specsync/jira/contact/troubleshooting.md>)
+- [FAQ](<https://docs.specsolutions.eu/specsync/jira/contact/faq.md>)
+- [Security](<https://docs.specsolutions.eu/specsync/jira/contact/security.md>)

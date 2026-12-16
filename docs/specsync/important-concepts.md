@@ -1,0 +1,26 @@
+# Guides
+
+Please check the following guides.
+
+- [What is my Azure DevOps project URL?](<https://docs.specsolutions.eu/specsync/important-concepts/what-is-my-server-url.md>)
+- [How to define the local feature-set to be synchronized](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-define-the-local-feature-set-to-be-synchronized.md>)
+- [Filters and scopes](<https://docs.specsolutions.eu/specsync/important-concepts/filters-and-scopes.md>)
+- [How to synchronize automated test cases](<https://docs.specsolutions.eu/specsync/important-concepts/synchronizing-automated-test-cases.md>)
+- [How to use SpecSync from build or release pipeline](<https://docs.specsolutions.eu/specsync/important-concepts/synchronizing-test-cases-from-build.md>)
+- [How to publish test results from pipelines using the VSTest task](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-publish-test-results-from-pipelines-using-the-vstest-task.md>)
+- [How to use the SpecSync Azure DevOps pipeline tasks](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-use-the-pipeline-tasks.md>)
+- [How to enable command line completion](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-enable-command-line-completion.md>)
+- [How to link GitHub pull requests](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-link-github-pull-requests.md>)
+- [How to upgrade to a newer version of SpecSync](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-upgrade-specsync.md>)
+- [How to attach files to test results](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-attach-files-to-test-results.md>)
+- [Using SpecSync with SpecFlow+](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-specflow-plus.md>)
+- [Using SpecSync with Cucumber](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-cucumber.md>)
+- [Using SpecSync with Cypress](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-cypress.md>)
+- [Using SpecSync with Postman](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-postman.md>)
+- [Using SpecSync with TestNG](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-with-testng.md>)
+- [Using SpecSync on macOS or Linux](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-on-osxlinux-page.md>)
+- [Using SpecSync inside a Docker container](<https://docs.specsolutions.eu/specsync/important-concepts/using-specsync-inside-a-docker-container.md>)
+- [How to handle Test Cases of multiple parallel application releases](<https://docs.specsolutions.eu/specsync/important-concepts/how-to-handle-test-cases-of-multiple-parallel-application-releases.md>)
+- [Migrating from SpecSync v3 to v5](<https://docs.specsolutions.eu/specsync/important-concepts/migrating-from-specsync-v3-to-v5.md>)
+- [Migrating from SpecSync v2 to v3](<https://docs.specsolutions.eu/specsync/important-concepts/migrating-from-specsync-v2-to-v3.md>)
+- [Migrating from SpecSync v1 to v2](<https://docs.specsolutions.eu/specsync/important-concepts/migrating-from-specsync-v1.md>)

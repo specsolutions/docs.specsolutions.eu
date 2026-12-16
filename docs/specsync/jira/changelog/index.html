@@ -1,0 +1,6312 @@
+
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation of SpecSync for Jira">
+      
+      
+      
+        <link rel="canonical" href="https://docs.specsolutions.eu/specsync/jira/changelog/">
+      
+      
+      
+        <link rel="describedby" href="../llms.txt">
+        
+          <link rel="alternate" type="text/markdown" href="../changelog.md">
+        
+      
+      
+        <link rel="prev" href="../important-concepts/migrating-from-specsync-v3-to-v5/">
+      
+      
+        <link rel="next" href="../roadmap/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/branding/logo.svg">
+      <meta name="generator" content="zensical-0.1.5">
+    
+    
+      
+        <title>Changelog - SpecSync Documentation</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.5cb9f1ba.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/theme/fonts.css">
+    
+      <link rel="stylesheet" href="../assets/theme/specsync.css">
+    
+    <script>__md_scope=new URL("/specsync/",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+  <script>
+    (function () {
+      var property = "G-S8JK4L9J9V";
+      var prefix = "specsync";
+      var consent = __md_get("__consent");
+      if (!consent) return;
+      if (!consent.analytics) {
+        document.cookie.split(";").forEach(function (cookie) {
+          var name = cookie.split("=")[0].trim();
+          if (name.indexOf(prefix + "_ga") !== 0) return;
+          var expired = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+          document.cookie = expired;
+          var parts = location.hostname.split(".");
+          for (var i = 0; i < parts.length - 1; i++)
+            document.cookie = expired + "; domain=" + parts.slice(i).join(".");
+        });
+        return;
+      }
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      // with "set", because Google's script ignores the prefix in "config" (tested, December 2026)
+      gtag("set", { cookie_prefix: prefix });
+      gtag("js", new Date());
+      // Page views of the instant navigation are counted by the "enhanced measurement" of the
+      // property (browser history events), so they are not sent here, unlike in the theme.
+      gtag("config", property);
+      var script = document.createElement("script");
+      script.async = true;
+      script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(property);
+      document.head.appendChild(script);
+    })();
+  </script>
+
+    
+    
+  
+    <meta name="robots" content="noindex">
+  
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="SpecSync Documentation" class="md-header__button md-logo" aria-label="SpecSync Documentation" data-md-component="logo">
+      
+  <img src="../assets/branding/logo.svg" alt="SpecSync Documentation">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            SpecSync Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Changelog
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      <nav class="ss-shortcuts" aria-label="Shortcuts">
+  
+    
+    <a href="../getting-started/" class="ss-shortcuts__link">Getting Started</a>
+  
+    
+    <a href="../reference/configuration/" class="ss-shortcuts__link">Configuration</a>
+  
+    
+    <a href="../important-concepts/" class="ss-shortcuts__link">Guides</a>
+  
+    
+    <a href="../downloads/" class="ss-shortcuts__link">Downloads</a>
+  
+</nav>
+    
+    
+      <nav class="ss-product-toggle" aria-label="Product">
+  
+    
+      <a href="/specsync/" class="ss-product-toggle__item" data-ss-product-root="/specsync/" title="Switch to SpecSync for Azure DevOps">Azure DevOps</a>
+    
+  
+    
+      <span class="ss-product-toggle__item ss-product-toggle__item--current" aria-current="true" title="SpecSync for Jira">Jira</span>
+    
+  
+</nav>
+    
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun-moon" viewBox="0 0 24 24"><path d="M12 2v2M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715M16 12a4 4 0 0 0-4-4M19 5l-1.256 1.256M20 12h2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="SpecSync Documentation" class="md-nav__button md-logo" aria-label="SpecSync Documentation" data-md-component="logo">
+      
+  <img src="../assets/branding/logo.svg" alt="SpecSync Documentation">
+
+    </a>
+    SpecSync Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Introduction to SpecSync for Jira
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../getting-started/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Getting started
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Getting started
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/getting-started-specflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Getting started using SpecFlow
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/getting-started-cucumber/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Getting started using Cucumber or other Gherkin-based BDD tool
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../installation/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Installation & Setup
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Installation & Setup
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/dotnet-core-tool/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Install as .NET tool
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/dotnet-console/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Install as .NET Console App
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/native-binaries/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Install as native binaries
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/docker-image/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Install as Docker image
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/verifying-downloads/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Verify the downloaded packages
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/setup-and-configure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setup and Configure
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../features/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Features
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Features
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../features/push-features/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Push features
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Push features
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/pushing-scenario-changes-to-test-cases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pushing scenario changes to Test Cases
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/configuring-the-format-of-the-synchronized-test-cases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Configuring the format of the synchronized test cases
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/synchronizing-scenario-outlines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Synchronizing Scenario Outlines
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/update-test-case-fields/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Update Test Case fields
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/attach-files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Attach files to Test Cases using tags
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-setting-test-case-fields-with-default-values/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Setting Test Case fields with default values
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-update-custom-test-case-fields-on-push/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Update custom Test Case fields on push
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-ignoring-marked-test-case-steps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Ignoring marked Test Case steps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-ignoring-test-case-tags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Ignoring Test Case Tags
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-ignore-non-supported-local-tags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Ignore non-supported local tags
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-mapping-tags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Mapping tags
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-support-synchronizing-scenarios-from-a-branch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Synchronizing scenarios from feature branches
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-automatically-link-changed-test-cases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Automatically link changed Test Cases
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-sync-linked-artifact-titles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Synchronize linked artifact titles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-do-not-synchronize-title/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Do not synchronize title
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/push-features/customization-additional-steps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customization: Additional steps
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../features/pull-features/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pull features
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Pull features
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/pull-features/two-way-synchronization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pulling Test Case changes to local scenarios
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../features/common-synchronization-features/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Common synchronization features
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Common synchronization features
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/common-synchronization-features/configuration-key/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Configuration key
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/common-synchronization-features/remote-scope/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Remote scope
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/common-synchronization-features/linking-work-items-with-tags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Linking Work Items using tags
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/common-synchronization-features/synchronizing-test-case-hierarchies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Synchronizing Test Case hierarchies
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/common-synchronization-features/excluding-scenarios-from-synchronization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Excluding scenarios from synchronization
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/common-synchronization-features/synchronization-conflict-resolution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Synchronization conflict resolution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../features/test-result-publishing-features/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Test result publishing features
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Test result publishing features
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/test-result-publishing-features/publishing-test-result-files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Publishing test result files
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../features/general-features/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  General features
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  General features
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/general-features/server-authentication-options/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Jira authentication options
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/general-features/configuration-file/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Configuration file
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/general-features/hierarchical-configuration-files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hierarchical configuration files
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/general-features/local-test-case-conditions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Local test case conditions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/general-features/configuration-wizards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Configuration wizards
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/general-features/specsync-plugins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  SpecSync plugins
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/general-features/specsync-feed/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  SpecSync Feed
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/customizations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Customizations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/plugin-list/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Plugin list
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../licensing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Licensing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../important-concepts/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Guides
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Guides
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/what-is-my-server-url/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  What is my Jira server URL?
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/jira-test-case-management-solutions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Jira Test Case Management (TCM) solution
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/how-to-define-the-local-feature-set-to-be-synchronized/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  How to define the local feature-set to be synchronized
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/filters-and-scopes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Filters and scopes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/synchronizing-test-cases-from-build/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  How to use SpecSync from build or release pipeline
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/how-to-enable-command-line-completion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  How to enable command line completion
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/how-to-upgrade-specsync/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  How to upgrade to a newer version of SpecSync
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/how-to-attach-files-to-test-results/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  How to attach files to test results
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/using-specsync-with-cucumber/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Using SpecSync with Cucumber
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/using-specsync-with-cypress/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Using SpecSync with Cypress
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/using-specsync-with-postman/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Using SpecSync with Postman
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/using-specsync-with-testng/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Using SpecSync with TestNG
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/using-specsync-on-osxlinux-page/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Using SpecSync on macOS or Linux
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/using-specsync-inside-a-docker-container/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Using SpecSync inside a Docker container
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../important-concepts/migrating-from-specsync-v3-to-v5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Migrating from SpecSync v1 to v5
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Changelog
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Changelog
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#v5.8.0-unreleased" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.8.0 - unreleased
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.8.0 - unreleased">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.7.0-2026-12-08" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.7.0 - 2026/12/08
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.7.0 - 2026&#x2f;12&#x2f;08">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.6.0-2026-10-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.6.0 - 2026/10/21
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.6.0 - 2026&#x2f;10&#x2f;21">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.5.0-2026-08-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.5.0 - 2026/08/14
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.5.0 - 2026&#x2f;08&#x2f;14">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.4.0-2026-04-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.4.0 - 2026/04/20
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.4.0 - 2026&#x2f;04&#x2f;20">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.3.0-2026-02-04" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.3.0 - 2026/02/04
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.3.0 - 2026&#x2f;02&#x2f;04">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.2.0-2026-01-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.2.0 - 2026/01/20
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.2.0 - 2026&#x2f;01&#x2f;20">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.1.0-2026-01-08" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.1.0 - 2026/01/08
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.1.0 - 2026&#x2f;01&#x2f;08">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.0.0 - 2025/12/12
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.0.0 - 2025&#x2f;12&#x2f;12">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New features
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#improvements-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deprecation-notices" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Deprecation notices
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#v5-breaking" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Breaking changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-api-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin API improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug Fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1.3.5-2026-12-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1.3.5 - 2026/12/09
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.3.5 - 2026&#x2f;12&#x2f;09">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1.3.4-2025-12-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1.3.4 - 2025/12/12
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.3.4 - 2025&#x2f;12&#x2f;12">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-9" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.3.3-2025-03-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.3.3 - 2025/03/12
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.3.3 - 2025&#x2f;03&#x2f;12">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-9" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#new-plugins" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New Plugins
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.3.2-2024-03-06" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.3.2 - 2024/03/06
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.3.2 - 2024&#x2f;03&#x2f;06">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.3.1-2023-12-05" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.3.1 - 2023/12/05
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.3.1 - 2023&#x2f;12&#x2f;05">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.3.0-2023-03-01" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.3.0 - 2023/03/01
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.3.0 - 2023&#x2f;03&#x2f;01">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-features-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New features
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#new-plugins-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New Plugins
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#improvements-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.2.0-2023-03-01" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.2.0 - 2023/03/01
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.2.0 - 2023&#x2f;03&#x2f;01">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-features-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New features
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#new-plugins-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New Plugins
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deprecation-notices-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Deprecation notices
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#breaking-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Breaking changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#improvements-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.1.1-2022-11-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.1.1 - 2022/11/14
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.1.1 - 2022&#x2f;11&#x2f;14">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug Fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.1.0-2022-10-31" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.1.0 - 2022/10/31
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.1.0 - 2022&#x2f;10&#x2f;31">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-features-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New features
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#breaking-changes-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Breaking changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1-0-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.0.1 - 2022/04/05
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Release Model and Roadmap
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloads/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Downloads
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Reference
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_10">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Reference
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../reference/command-line-reference/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Command line reference
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_10_1" id="__nav_10_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_10_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_10_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Command line reference
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/command-line-reference/init-command/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  init
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/command-line-reference/upgrade-command/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  upgrade
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/command-line-reference/push-command/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  push
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/command-line-reference/pull-command/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  pull
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/command-line-reference/publish-test-results-command/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  publish-test-results
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/command-line-reference/version-command/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  version
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../reference/configuration/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Configuration reference
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_10_2" id="__nav_10_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_10_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_10_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Configuration reference
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-toolsettings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  toolSettings
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-local/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  local
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-remote/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  remote
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-jira/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  jira
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-knownremotes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  knownRemotes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10_2_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../reference/configuration/configuration-synchronization/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  synchronization
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_10_2_7" id="__nav_10_2_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_10_2_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_10_2_7">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  synchronization
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-push/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  push
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-pull/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  pull
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-links/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  links
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-attachments/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  attachments
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-format/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  format
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-fieldupdates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  fieldUpdates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-hierarchies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  hierarchies
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-publishtestresults/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  publishTestResults
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/configuration/configuration-customizations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  customizations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/compatibility/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Compatibility
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/older-versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Older versions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contact
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_11">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Contact
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contact/specsync-support/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  SpecSync Support
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contact/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Troubleshooting
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contact/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  FAQ
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contact/security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Security
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="http://speclink.me/specsync" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Project Website
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#v5.8.0-unreleased" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.8.0 - unreleased
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.8.0 - unreleased">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.7.0-2026-12-08" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.7.0 - 2026/12/08
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.7.0 - 2026&#x2f;12&#x2f;08">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.6.0-2026-10-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.6.0 - 2026/10/21
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.6.0 - 2026&#x2f;10&#x2f;21">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.5.0-2026-08-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.5.0 - 2026/08/14
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.5.0 - 2026&#x2f;08&#x2f;14">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.4.0-2026-04-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.4.0 - 2026/04/20
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.4.0 - 2026&#x2f;04&#x2f;20">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.3.0-2026-02-04" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.3.0 - 2026/02/04
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.3.0 - 2026&#x2f;02&#x2f;04">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.2.0-2026-01-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.2.0 - 2026/01/20
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.2.0 - 2026&#x2f;01&#x2f;20">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5.1.0-2026-01-08" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.1.0 - 2026/01/08
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.1.0 - 2026&#x2f;01&#x2f;08">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v5.0.0 - 2025/12/12
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v5.0.0 - 2025&#x2f;12&#x2f;12">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New features
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#improvements-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deprecation-notices" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Deprecation notices
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#v5-breaking" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Breaking changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-api-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin API improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug Fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1.3.5-2026-12-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1.3.5 - 2026/12/09
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.3.5 - 2026&#x2f;12&#x2f;09">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1.3.4-2025-12-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1.3.4 - 2025/12/12
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.3.4 - 2025&#x2f;12&#x2f;12">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-9" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.3.3-2025-03-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.3.3 - 2025/03/12
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.3.3 - 2025&#x2f;03&#x2f;12">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-9" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#new-plugins" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New Plugins
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#plugin-improvements-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Plugin Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.3.2-2024-03-06" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.3.2 - 2024/03/06
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.3.2 - 2024&#x2f;03&#x2f;06">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.3.1-2023-12-05" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.3.1 - 2023/12/05
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.3.1 - 2023&#x2f;12&#x2f;05">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.3.0-2023-03-01" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.3.0 - 2023/03/01
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.3.0 - 2023&#x2f;03&#x2f;01">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-features-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New features
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#new-plugins-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New Plugins
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#improvements-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.2.0-2023-03-01" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.2.0 - 2023/03/01
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.2.0 - 2023&#x2f;03&#x2f;01">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-features-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New features
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#new-plugins-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New Plugins
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deprecation-notices-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Deprecation notices
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#breaking-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Breaking changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#improvements-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.1.1-2022-11-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.1.1 - 2022/11/14
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.1.1 - 2022&#x2f;11&#x2f;14">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bug-fixes-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bug Fixes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1.1.0-2022-10-31" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.1.0 - 2022/10/31
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.1.0 - 2022&#x2f;10&#x2f;31">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-features-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        New features
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#breaking-changes-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Breaking changes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1-0-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        v1.0.1 - 2022/04/05
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="changelog">Changelog<a class="headerlink" href="#changelog" title="Permanent link">&para;</a></h1>
+<div class="admonition info">
+<p>The <a href="../important-concepts/how-to-upgrade-specsync/">How to upgrade to a newer version of SpecSync</a> guide contains information about how to upgrade to a newer version.</p>
+</div>
+<div class="admonition info">
+<p>For planned features in future releases please check the <a href="../roadmap/">Release Model and Roadmap</a> page.</p>
+</div>
+<h2 id="v5.8.0-unreleased">v5.8.0 - unreleased<a class="headerlink" href="#v5.8.0-unreleased" title="Permanent link">&para;</a></h2>
+<div class="admonition warning">
+<p><strong>SpecSync does not run with .NET 6 and .NET 7 anymore.</strong> If you use SpecSync as a <a href="../installation/dotnet-core-tool/">.NET tool</a>, you need .NET 8 or later from this version. See the details below.</p>
+</div>
+<h3 id="improvements">Improvements<a class="headerlink" href="#improvements" title="Permanent link">&para;</a></h3>
+<ul>
+<li>The <a href="../installation/dotnet-core-tool/">.NET tool</a> requires .NET 8 or later (.NET 8, 9, 10 or 11): the support of .NET 6 and .NET 7 has been removed. Earlier we announced this change for v6, but Microsoft ended the support of these frameworks in 2024, and the security updates of the components used by SpecSync are not available for them anymore. Before upgrading, please install a supported .NET SDK on the machines and build agents where SpecSync runs with .NET 6 or .NET 7 (these display the warning W5150 with the earlier v5 versions). If this is not possible, use the <a href="../installation/native-binaries/">native binaries</a>, the <a href="../installation/docker-image/">Docker image</a> or the <a href="../installation/dotnet-console/">.NET Console App</a>, which are not affected. The synchronized project can still use any .NET version. Existing v5 plugins can be used without changes. (#2002)</li>
+<li>SpecSync displays the warning W5162 when the <a href="../installation/dotnet-core-tool/">.NET tool</a> runs with .NET 8 or .NET 9, because Microsoft ended the support of these frameworks on 10 November 2026. SpecSync versions released after 10 May 2027 and SpecSync v6 will not run with them. Please install the .NET 10 SDK on the machines and build agents where this warning is displayed. Until then, please note that commands that finished without warnings earlier now return the exit code 5 (outside of Azure DevOps pipelines), and they fail if warnings are treated as errors (<code>--treatWarningsAsErrors</code>). To avoid this, add <code>W5162</code> to the <a href="../reference/configuration/configuration-toolsettings/"><code>toolSettings/suppressWarnings</code></a> setting. The general <a href="../reference/compatibility/#support-policy-for-.net-versions">support policy for .NET versions</a> is now documented as well. (#2008)</li>
+<li>The .NET Console App (<a href="https://www.nuget.org/packages/SpecSync.Jira.Console">SpecSync.Jira.Console</a>) is now a self-contained Windows (x64) application that does not need an installed .NET Framework. The NuGet package, the location and the name of the executable have not changed, so no changes are needed in existing scripts. The package is larger than before (approximately 45 MB), and 32-bit Windows is not supported anymore. The <a href="../installation/native-binaries/">native binaries</a> can now also be downloaded for Windows (x64): on the <a href="../downloads/">Downloads</a> page, they replace the zip file of the .NET Console App, and the executable is in the root folder of the zip file instead of the <code>tools</code> folder. See <a href="../installation/dotnet-console/">Install as .NET Console App</a> for details. (#1881)</li>
+<li>Update dependencies that have known security vulnerabilities (not effectively exploitable in SpecSync, but updated for dependency hygiene): <a href="https://github.com/advisories/GHSA-jhxf-6qff-p2jg">GHSA-jhxf-6qff-p2jg</a>, <a href="https://github.com/advisories/GHSA-mr7c-36pq-2g89">GHSA-mr7c-36pq-2g89</a> (#1995)</li>
+<li>The <a href="../reference/command-line-reference/">command line reference</a> is now generated from the command definitions, so it always contains the same options as the <code>--help</code> output. It now also describes the options that were missing (e.g. <code>--forceExitCode</code>), and the help texts of several options have been corrected. The <code>re-link</code> command and the <code>--ignoreCertificateErrorsForThumbprint</code> option are not supported for Jira, so they are not displayed in the help anymore. (#2009)</li>
+<li>Various stability and maintainability improvements (#1985, #1990, #1991, #1993, #1996, #2003, #2006, #2010, #2011, #2013, #2014, #2015, #2016, #2017)</li>
+</ul>
+<h3 id="plugin-improvements">Plugin Improvements<a class="headerlink" href="#plugin-improvements" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Small packaging improvements in the following plugins: SpecSync.Plugin.PostmanTestSource v5.0.1, SpecSync.Plugin.MsTestTestSource v5.1.1, SpecSync.Plugin.NUnitTestSource v5.1.1, SpecSync.Plugin.TestNGTestSource v5.0.1 (#2012)</li>
+</ul>
+<h3 id="bug-fixes">Bug fixes<a class="headerlink" href="#bug-fixes" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: Secrets in the configuration are not fully masked in verbose and diagnostics output. The license key (<code>toolSettings/license</code>), the Zephyr Scale access token (<code>jira/zephyrScaleAccessToken</code>), the plugin parameters, secrets specified with <code>--configOverride</code>, and user names or passwords that contain a double quote are now masked as well. (#2004)</li>
+<li>Fix: Push to Jira Cloud fails with an unhandled error when the request rate limit is reached. SpecSync now waits and repeats the requests that Jira or Zephyr Scale refused because of the rate limit (HTTP 429). (#2007)</li>
+<li>Fix: <code>toolSettings/parentConfig</code> in the user-specific configuration causes a circular reference error. The <code>toolSettings/parentConfig</code> and <code>toolSettings/ignoreParentConfig</code> settings cannot be used in the <a href="../features/general-features/hierarchical-configuration-files/#user-specific-configuration-files">user-specific configuration file</a>: SpecSync now ignores them there with a warning (W7136). The description of <code>toolSettings/ignoreParentConfig</code> has been corrected: the user-specific configuration settings are applied even if it is set to <code>true</code>. (#1998)</li>
+</ul>
+<h2 id="v5.7.0-2026-12-08">v5.7.0 - 2026/12/08<a class="headerlink" href="#v5.7.0-2026-12-08" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-1">Improvements<a class="headerlink" href="#improvements-1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Temporary license extension: an expired Standard or Enterprise license can be used for 30 days after its expiration date while its renewal is pending, by accepting the temporary license extension terms for the license with the new <code>toolSettings/acceptTemporaryExtensionTermsFor</code> setting. The license ID is displayed by the <code>info</code> command. See <a href="../licensing/#temporary-license-extension">Licensing</a> for details. (#1978)</li>
+<li>SpecSync Feed: the feed has been improved so that it can show important security-related announcements securely. The info and hint messages of the feed can now be hidden with the new <code>toolSettings/feedMessages</code> setting. See <a href="../features/general-features/specsync-feed/">SpecSync Feed</a> for details. (#1971)</li>
+<li>Every released package contains a Software Bill of Materials (SBOM) in CycloneDX format (<code>specsync.cdx.json</code>). The Docker image also contains the SBOM of its operating system packages (<code>/specsync/os.cdx.json</code>). See <a href="../contact/security/#software-bill-of-materials-sbom">Security</a> for details. (#1970)</li>
+<li>The SHA-256 checksums of the direct download packages and the digest of the Docker image are published on the <a href="../downloads/">Downloads</a> page, so that the downloaded files can be verified. See <a href="../installation/verifying-downloads/">Verify the downloaded packages</a> for details. (#1966)</li>
+<li>The direct download packages (.zip files) contain signed binaries. (#1964)</li>
+<li>Disable DTD processing when loading test result files to improve security (#1958)</li>
+<li>Update dependencies that have known security vulnerabilities (not effectively exploitable in SpecSync, but updated for dependency hygiene) (#1950)</li>
+<li>Support for .NET 11: The <a href="../installation/dotnet-core-tool/">.NET tool installation</a> now works on systems that only have .NET 11.0 SDK. (#1953)</li>
+<li>Various stability and maintainability improvements (#1948, #1949, #1951, #1954, #1955, #1956, #1957, #1959, #1961, #1962, #1963, #1967, #1968, #1969, #1973, #1974, #1975, #1977, #1983)</li>
+</ul>
+<h3 id="bug-fixes-1">Bug fixes<a class="headerlink" href="#bug-fixes-1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: publish-test-results might report a passed test as not executed when there are multiple reruns and the last is "not executed" (#1979)</li>
+<li>Fix: Error reports are sent even with <code>disableStats</code> set (#1982)</li>
+</ul>
+<h2 id="v5.6.0-2026-10-21">v5.6.0 - 2026/10/21<a class="headerlink" href="#v5.6.0-2026-10-21" title="Permanent link">&para;</a></h2>
+<h3 id="bug-fixes-2">Bug fixes<a class="headerlink" href="#bug-fixes-2" title="Permanent link">&para;</a></h3>
+<h3 id="plugin-improvements-1">Plugin Improvements<a class="headerlink" href="#plugin-improvements-1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>SpecSync.Plugin.NUnitTestSource v5.1.0:<ul>
+<li>Fix: SpecSync.Plugin.NUnitTestSource: File-scoped namespace declarations are not recognized (#1934)</li>
+</ul>
+</li>
+</ul>
+<h2 id="v5.5.0-2026-08-14">v5.5.0 - 2026/08/14<a class="headerlink" href="#v5.5.0-2026-08-14" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-2">Improvements<a class="headerlink" href="#improvements-2" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Allow customizing Reqnroll automation settings. The <code>synchronization/automation/automatedTestStorage</code> configuration setting can be used to override the "automated test storage" field. The value loaders <code>ReqnrollToIdentifier</code> and <code>ReqnrollToNamespaceWithDot</code> can be used to fully customize the automation field settings even if the Reqnroll project details are not recognized. (#1918)</li>
+<li>Value loaders to handle empty paths (<code>EmptyFolderToDot</code> and <code>AddFolderSeparator</code>) have been added to allow customizing the automation field settings even if the Reqnroll project details are not recognized. See <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-fieldupdates/#value-loaders">value loaders documentation</a> for details. (#1919)</li>
+<li>Support for matching to tags in local artifact conditions that contain new lines (#1913)</li>
+<li>Value loader to replace underscores with spaces: <code>UnderscoreToSpace</code>. See <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-fieldupdates/#value-loaders">value loaders documentation</a> for details. (#1912)</li>
+<li>Allow using value loaders for wildcard match placeholders (e.g. {1:HTML}) (#1911)</li>
+<li>Additional steps customization: Allow including additional steps to the step list based on tags. This is useful for test case sources supported via <a href="../features/plugin-list/">SpecSync plugins</a> (e.g. C# MsTest tests) where the plugin cannot detect steps itself. See <a href="../features/push-features/customization-additional-steps/">feature documentation</a> for details. (#1914)</li>
+<li>Update dependencies that have known security vulnerabilities (#1932)</li>
+<li>Various stability and maintainability improvements (#1896)</li>
+</ul>
+<h3 id="plugin-improvements-2">Plugin Improvements<a class="headerlink" href="#plugin-improvements-2" title="Permanent link">&para;</a></h3>
+<ul>
+<li>SpecSync.Plugin.JestTestSource v5.2.1 (initial stable version): <ul>
+<li>SpecSync.Plugin.JestTestSource: Support React/Jest test source for JavaScript, TypeScript, JSX &amp; TSX files (#1886, #1904, #1899, #1898, #1900)</li>
+</ul>
+</li>
+<li>SpecSync.Plugin.MsTestTestSource v5.1.0: <ul>
+<li>Fix: SpecSync.Plugin.MsTestTestSource: File-scoped namespace declarations are not recognized (#1933)</li>
+</ul>
+</li>
+<li>SpecSync.Plugin.NUnitTestSource v5.1.0: <ul>
+<li>Fix: SpecSync.Plugin.NUnitTestSource: File-scoped namespace declarations are not recognized (#1934)</li>
+</ul>
+</li>
+</ul>
+<h3 id="bug-fixes-3">Bug fixes<a class="headerlink" href="#bug-fixes-3" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: SpecSync.PluginDependency.CSharpSource: File-scoped namespace declarations are not recognized (#1930)</li>
+</ul>
+<h2 id="v5.4.0-2026-04-20">v5.4.0 - 2026/04/20<a class="headerlink" href="#v5.4.0-2026-04-20" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-3">Improvements<a class="headerlink" href="#improvements-3" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Improve synchronization performance with parallel processing resulting in 5-10x performance improvement (#1374)</li>
+<li>Improve error summary of synchronization failures (#1878)</li>
+<li>Update dependencies that have known security vulnerabilities (#1879)</li>
+<li>Various stability and maintainability improvements (#1850, #1858, #1882)</li>
+</ul>
+<h3 id="bug-fixes-4">Bug fixes<a class="headerlink" href="#bug-fixes-4" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: New lines in scenario outline examples table are not restored correctly with pull (#1853)</li>
+<li>Fix: Docstrings that contain <code>"""</code> are not restored correctly with pull (#1854)</li>
+</ul>
+<h2 id="v5.3.0-2026-02-04">v5.3.0 - 2026/02/04<a class="headerlink" href="#v5.3.0-2026-02-04" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-4">Improvements<a class="headerlink" href="#improvements-4" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Enable validation rules for configuration key rules: only allow alphanumeric and ".", "-", and "_"; the length must be between 3 and 80 (#1833)</li>
+<li>Improve error handling of integration errors (#1831)</li>
+<li>Verify linked issue to be a Test Case when synchronizing a local test case. (#1836)</li>
+<li>Improve summary display of errors (in case of many scenarios), by also mentioning in the summary, which Test Case could not be saved and include details. (#1823)</li>
+<li>Various stability and maintainability improvements (#1830, #1835)</li>
+</ul>
+<h3 id="bug-fixes-5">Bug fixes<a class="headerlink" href="#bug-fixes-5" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: Upgrade wizard tries to perform v3-v5 upgrade if compatibility version is greater than 5 or in 5.x format (#1819)</li>
+<li>Fix: Scenario Outline with empty examples block causes NullReferenceException (#1834)</li>
+<li>Fix: TRX test results created by xUnit V3 MTP using Microsoft.Testing.Extensions.TrxReport cannot be processed (#1821)</li>
+</ul>
+<h2 id="v5.2.0-2026-01-20">v5.2.0 - 2026/01/20<a class="headerlink" href="#v5.2.0-2026-01-20" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-5">Improvements<a class="headerlink" href="#improvements-5" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Update SpecSync native binaries and Docker images to be based on .NET 10.0 from .NET 6.0 (.NET 6.0 is deprecated) (#1813)</li>
+<li>Various stability and maintainability improvements (#1811)</li>
+</ul>
+<h2 id="v5.1.0-2026-01-08">v5.1.0 - 2026/01/08<a class="headerlink" href="#v5.1.0-2026-01-08" title="Permanent link">&para;</a></h2>
+<h3 id="bug-fixes-6">Bug fixes<a class="headerlink" href="#bug-fixes-6" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: User name or personal access token (PAT) cannot be saved to user-specific configuration file (#1806)</li>
+<li>Fix: .NET Project file is incorrectly detected from a sub-folder of the configuration root (#1807)</li>
+<li>Fix: TRX test results created by xUnit V3 MTP test adapter cannot be processed (#1808)</li>
+</ul>
+<h2 id="v5">v5.0.0 - 2025/12/12<a class="headerlink" href="#v5" title="Permanent link">&para;</a></h2>
+<div class="admonition info">
+<p>All fixes up to SpecSync for Jira v1.3.4 are included in this release.</p>
+</div>
+<p>For detailed instructions on how to upgrade please check the <a href="../important-concepts/migrating-from-specsync-v3-to-v5/">Migrating from SpecSync v1 to v5</a> guide.</p>
+<h3 id="new-features">New features<a class="headerlink" href="#new-features" title="Permanent link">&para;</a></h3>
+<ul>
+<li>SpecSync switches to <a href="https://semver.org/">semantic versioning</a>. (#1233)<ul>
+<li>From this version, the major version number (currently <code>5</code>) represents compatibility range and breaking changes. </li>
+<li>The minor version number (currently <code>0</code>) always denotes non-breaking changes and feature additions. </li>
+<li>The patch number will only be used for release hot-fixes. </li>
+<li>The SpecSync plugins will be versioned according to the main version: a plugin version 5.4.1 is compatible with any SpecSync v5.* versions. </li>
+<li>Both SpecSync for Azure DevOps and SpecSync for Jira will use the same versioning scheme and the plugins are cross-compatible between these products.</li>
+<li>We recommend to always upgrade to the latest minor and patch version within the same major version.</li>
+</ul>
+</li>
+<li>Configuration upgrade wizard: The <code>specsync upgrade</code> command analyzes your configuration file, applies the necessary changes for deprecated settings and offers configuring new features. The <code>upgrade</code> command should be used primarily for major version upgrades, but can be re-invoked any time to configure optional features. See <a href="../features/general-features/configuration-wizards/#upgrade-wizard">Configuration wizards</a> for details. (#1279)</li>
+<li>Improved integration to Azure DevOps pipelines:<ul>
+<li>When a SpecSync command fails, it automatically fails the pipeline task without using non-zero exit codes. This produces cleaner error messages. The non-zero exit codes can be forced with <code>--forceExitCode</code> command line option. (#1110)</li>
+<li>SpecSync v5 does not fail the Azure DevOps pipelines automatically for warnings, but registers the warning to the pipeline result instead. If you want to fail the pipelines for warnings, use the <code>--treatWarningsAsErrors</code> option. (#1110)</li>
+<li>The log file produced by the <code>--log</code> command line option is automatically included to the pipeline build logs. (#1216)</li>
+<li>The pipeline output log uses colors</li>
+</ul>
+</li>
+<li>There are new options to maintain "remote scope". Remote scope is a piece of information in Jira that is used to detect if a local test case has been removed. Configuring a remote scope is optional, but if it is not specified SpecSync will not be able to detect removed local test cases and could not mark the related Test Cases and remove them from the suite hierarchies. The remote scope is now configured using the <code>remote/scope</code> configuration setting. See <a href="../features/common-synchronization-features/remote-scope/">Remote scope</a> for details. There are more options now to use remote scope: (#1282, #1619)<ul>
+<li>Configure a <code>tag</code> remote scope that uses a tag <code>specsync:&lt;configuration-key&gt;</code> to know if a Test Case was managed by SpecSync. (#588)</li>
+</ul>
+</li>
+<li>The SpecSync configurations can be identified with a "configuration key". The configuration key can be specified in the <code>configurationKey</code> setting of the configuration file. The configuration key is included in the Test Case change comments, so SpecSync is able to detect and provide a warning by default when a Test Case is synchronized from multiple SpecSync configurations. This behavior can be changed by the <code>synchronization/push/configurationConflictResolution</code> setting. The configuration key is also used for marking Test Cases of deleted local test cases (scenarios) and also by <code>tag</code> remote scope. Specifying a configuration key is optional, but recommended. See <a href="../features/common-synchronization-features/configuration-key/">Configuration key</a> for details. (#1387)</li>
+<li>The command line options supports completion using the "dotnet-suggest" tool. See <a href="../important-concepts/how-to-enable-command-line-completion/">How to enable command line completion</a> for details. (#1487)</li>
+<li>Allow suppressing warnings with either the <code>toolSettings/suppressWarnings</code> configuration setting. You an specify warning codes in an array, e.g. <code>"suppressWarnings": ["W5113", "W5126"]</code> (#1158)</li>
+<li>Support for license keys as an alternative of license files. The license key can be specified in the  <code>toolSettings/license</code> configuration setting or with the <code>--license</code> command line option. The configuration setting supports loading the value from environment variable with <code>{env:ENV_VAR}</code>, but SpecSync will automatically load the license key from the environment variable <code>SPECSYNC_LICENSE_KEY</code>. You can use the <code>specsync upgrade</code> command to convert your license file to license key, but you can also ask <a href="../contact/specsync-support/">support</a> to get your license key. License files are still supported. (#1266, #1758)</li>
+<li>Allow treating warnings as errors for greater security by setting the <code>toolSettings/treatWarningsAsErrors</code> setting to <code>true</code> or using the <code>--treatWarningsAsErrors</code> command line option. (#1477)</li>
+<li>The <code>publishTestResults/publishAttachmentsForPassingTests</code> configuration setting controls which attachments should be published for passing tests. In the prior releases both the files attached to the test results (e.g. screenshots) and the test output were attached to the result. Publishing the test output attachments causes performance issues therefore, you can control now which attachments of the passing tests should be published. The possible options are <code>none</code> - no attachments are published for passing tests, <code>files</code> - only file attachments are published (default), <code>all</code> - both file attachments and test output are attached. In prior releases all attachments were published, so the default behavior is a breaking change. <em>Note: this setting and the changes of defaults does not affect publishing failing tests.</em> (#1485)</li>
+</ul>
+<h3 id="improvements-6">Improvements<a class="headerlink" href="#improvements-6" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Allow <a href="https://speclink.me/specsync-glob">glob pattern</a> syntax for test result file names (<code>--testResult</code>, <code>-r</code> option) (#1071)</li>
+<li>Improve logging to better explain why test results are filtered out for <code>publish-test-results</code> command (#1588)</li>
+<li>Improve usability of file pattern conditions by hinting potential causes for not processing any local test cases (#1262)</li>
+<li>Automatically enable verbose mode if <code>--diag</code> is used, except for <code>timing</code> diag category (#1524)</li>
+<li>Console options that supported multiple values and so far allowed semicolon-separated list now allow using the options multiple times. The semicolon-separated value list is still supported. Affected options: <code>--testResult</code>, <code>-r</code>, <code>--diag</code>, <code>--attachFile</code>, <code>--hierarchy</code> (#1487)</li>
+<li>Improved error handling if Git URL is used for project URL. (#1484)</li>
+<li>Add error codes for all errors (#1476)</li>
+<li>Allow using <code>{test-case-id}</code> placeholder in field updates and test result settings. (#1358)</li>
+<li>The repeating step keywords in synchronized Test Case steps can be normalized to the first step keyword by setting the <code>synchronization/format/normalizeRepeatingStepKeywords</code> setting to <code>true</code>. For example, if a <code>Given</code> step is followed by another <code>Given</code> step, the second step will be changed to <code>And</code>. (#1622)</li>
+<li>The <code>--testRunSetting</code> and <code>--testResultSetting</code> command line options are now available for <code>publish-test-result</code> command. (#974)</li>
+<li>Added <code>skipWithWarning</code> and <code>overwriteWithWarning</code> conflict resolution methods, <code>skip</code> will not report a warning (#1395, #1391)</li>
+<li>The support for wildcard conditions has been extended to multiple wildcards and wildcards at any position in a single predicate (so far only a single tail wildcard was supported). For example <code>@env-*-db-*</code> matches <code>@env-prod-db-mysql</code>. The literal <code>*</code> characters in tags has to be escaped as <code>\*</code>. (#1600)</li>
+<li>Improve display of warning summary (#1393)</li>
+<li>Detect when local and remote test case have been updated in the same way and reset hash (#1389)</li>
+<li>Include configuring Test Case hierarchy synchronization and remote scope in the configuration wizards (<code>init</code>, <code>upgrade</code>). (#1388, #1386)</li>
+<li>Improved coloring of console output (#1385)</li>
+<li>Improved performance of Test Suite operations (#1320)</li>
+<li>Text values can be converted to fields that accept Markdown (e.g. test result comment) using the  <code>TextToMarkdown</code> value loader. (#1475)</li>
+<li>Creating new scenarios from Test Cases is now also available for Jira. In order to use the feature, set the <code>synchronization/pull/enableCreatingNewLocalTestCases</code> configuration setting to <code>true</code>. (#1620)</li>
+<li>The dependency to the deprecated <code>BoDi</code> NuGet package has been removed. (#1786)</li>
+<li>The Cucumber Messages support has been updated to support Cucumber Messages v31. (#1783)</li>
+<li>The Gherkin support has been updated to support Gherkin v37. (#1783)</li>
+<li>Various stability and maintainability improvements (#1548, #1587, #1588, #1535, #1534, #1533, #1532, #1525, #1511, #1512, #1480, #1467, #1468, #816, #1205, #1394, #1384, #1280, #1513, #1797, #1795, #1526, #1765, #1667, #1739, #1738, #1656)</li>
+<li>Plugin API improvements (see details below) (#1752, #1769, #1463, #1162, #1751, #1790, #1161, #1321, #1502, #1711)</li>
+</ul>
+<h3 id="deprecation-notices">Deprecation notices<a class="headerlink" href="#deprecation-notices" title="Permanent link">&para;</a></h3>
+<p>The following settings are still usable with the new version but provide a warning. The deprecated settings will be removed in the next major release.</p>
+<div class="admonition info">
+<p>Most of the deprecated settings are automatically fixed by invoking the new <code>specsync upgrade</code> command
+(see <a href="../features/general-features/configuration-wizards/#upgrade-wizard">Configuration wizards – Upgrade</a>).</p>
+</div>
+<ul>
+<li>The configuration setting <code>customizations/customFieldUpdates</code> has been replaced by <code>synchronization/fieldUpdates</code>. See <a href="../features/push-features/update-test-case-fields/">Update Test Case fields</a> feature description for details. (#1589)</li>
+<li>The configuration setting <code>local/tags</code> has been renamed to <code>local/condition</code> (#1529)</li>
+<li>The configuration settings <code>publishTestResult/testResult/filePath</code> and <code>publishTestResult/testResult/files</code> have been replaced by <code>publishTestResults/testResults/sources</code> (#1462)</li>
+<li>The configuration setting <code>publishTestResult/testResult/fileFormat</code> has been replaced by <code>publishTestResults/testResults/resultFormat</code> (#1462)</li>
+<li>The configuration setting <code>customizations/synchronizeLinkedArtifactTitles</code> has been renamed to <code>customizations/synchronizeLinkedResourceTitles</code> (#1526)</li>
+<li>The configuration setting <code>local/defaultFeatureLanguage</code> has been renamed to <code>local/defaultDocumentLanguage</code> (#1526)</li>
+<li>The configuration setting <code>synchronization/pull/enableCreatingScenariosForNewTestCases</code> has been renamed to <code>synchronization/pull/enableCreatingNewLocalTestCases</code> (#1602)</li>
+<li>The <code>ignore</code> and <code>forceOverride</code> conflict resolution method has been replaced with with <code>overwrite</code> (#1392, #1390)</li>
+<li>The command line option <code>--diagCategories</code> has been replaced by <code>--diag</code> (#1523)</li>
+<li>The command line option <code>--tagFilter</code> has been replaced by <code>--filter</code> (#1491)</li>
+<li>The command line option <code>--attachedFiles</code> has been replaced by <code>--attachFile</code> (#1495, #1657)</li>
+<li>The command line option <code>--testResultFile</code> has been replaced by <code>--testResult</code> (#1461)</li>
+<li>The command line option <code>--testResultFileFormat</code> has been replaced by <code>--testResultFormat</code> (#1461)</li>
+<li>The command line option <code>--testPlanId</code> has been replaced by <code>--testPlan</code>. With the <code>--testPlan</code> option you can specify ID values using the <code>#1234</code> format. (#1459)</li>
+<li>The command line options <code>--buildId</code>, <code>--buildNumber</code>, <code>--buildFlavor</code>, <code>--buildPlatform</code> have been removed. Use <code>--testRunSetting buildId=123</code> (and <code>buildNumber</code>, <code>buildFlavor</code>, <code>buildPlatform</code>) instead. (#1460)</li>
+<li>When SpecSync is used with .NET 6 or .NET 7, a warning is displayed. The official support of these frameworks have been ended by Microsoft so it is not recommended to use SpecSync with these. Please note that the .NET framework used for SpecSync does not have to be the same as the .NET framework of the synchronized project. (#1471)</li>
+</ul>
+<h3 id="v5-breaking">Breaking changes<a class="headerlink" href="#v5-breaking" title="Permanent link">&para;</a></h3>
+<ul>
+<li>The SpecSync command line execution support for .NET 3.1 and .NET 5 has been removed. The official support of these frameworks have been ended by Microsoft so it is not recommended to use SpecSync with these. To continue using these frameworks, please use SpecSync 1.3. Please note that the .NET framework used for SpecSync does not have to be the same as the .NET framework of the synchronized project. (#872)</li>
+<li>SpecSync v5 does not fail the Azure DevOps pipelines automatically for warnings, but registers the warning to the pipeline result instead. If you want to fail the pipelines for warnings, use the <code>--treatWarningsAsErrors</code> option.</li>
+<li>The default behavior for publishing attachments for the passing tests has been changed (see #1485). In the prior releases both the files attached to the test results (e.g. screenshots) and the test output were attached to the result. According to the new default, only file attachments are published for passing tests. The behavior can be controlled by the <code>publishTestResults/publishAttachmentsForPassingTests</code> setting. The setting <code>all</code> represents the previous default. <em>Note: this setting and the changes of defaults does not affect publishing failing tests.</em> (#1485)</li>
+<li>The exit code of the command line tool for errors is not always <code>10</code> anymore, but in range between <code>10</code> and <code>19</code>. (#1478)</li>
+<li>In previous releases when a Test Suite name was used without specifying a Test Plan, SpecSync used the Test Suite from the first Test Plan it found. This has been changed to search through all Test Plans and report an error if the Test Suite name is not unique. To avoid name collisions, it is recommended to specify the Test Plan and refer to the Test Suite by <code>path</code>. (#1474)</li>
+<li>The <code>name</code> setting of the Test Suite specification has been replaced by <code>titleSearch</code> to avoid confusion. If the Test Suite is a top-level suite in the Test Plan, consider using the <code>path</code> setting instead. (#1724)</li>
+<li>The escaping behavior in conditions have changed: the escape character (<code>\</code>) escapes only a specified set of characters (<code>\</code>, <code>(</code>, <code>)</code>, <code>;</code>, <code>'</code>, <code>"</code>, <code></code>, <code>*</code>) instead of all characters. This helps for specifying Windows paths in conditions. (#1473)</li>
+<li>The literal <code>*</code> characters of tags in conditional has to be escaped as <code>\*</code>, because now they are treated as wildcard. (#1600)</li>
+<li>The configuration settings that have been deprecated earlier are removed now: <code>publishTestResults/ignoreNotExecutedTests</code>, <code>local/featureFileSource/*</code>, <code>synchronization/link[]/targetWorkItemType</code>, <code>toolSettings/testCaseWorkItemName</code>, <code>toolSettings/testSuiteWorkItemName</code>, <code>customizations/synchronizeLinkedArtifactTitles/linkLabelSeparator</code>, <code>publishTestResults/createSubResults</code>, <code>publishTestResults/runName</code>, <code>publishTestResults/runComment</code>, <code>publishTestResults/runType</code>, <code>publishTestResults/testResultComment</code> (#1457)</li>
+<li>The support for including the newly created feature files to legacy non-SDK style .NET projects has been removed. The created feature files has to be included to the project manually. This does not impact usual, SDK-style .NET projects. (#1755)</li>
+</ul>
+<h3 id="plugin-improvements-3">Plugin Improvements<a class="headerlink" href="#plugin-improvements-3" title="Permanent link">&para;</a></h3>
+<ul>
+<li>All plugins have been updated to be compatible with SpecSync v5. According to the new versioning policy, the plugins that are compatible with SpecSync v5 have their major version set to 5. Please make sure to update to the latest plugin versions. See <a href="../features/plugin-list/">plugin list</a> for details. (#1547)</li>
+</ul>
+<h3 id="plugin-api-improvements">Plugin API improvements<a class="headerlink" href="#plugin-api-improvements" title="Permanent link">&para;</a></h3>
+<p>The plugin API has been significantly changed to reflect the improvements related to synchronizing requirement issues, non-BDD projects and projects that use source document that are not physical files (e.g. a Postman collection). The official plugins have been upgraded to v5 already. If you need help with upgrading your custom plugins, please <a href="../contact/specsync-support/">contact us</a>.</p>
+<p>The main changes are:</p>
+<ul>
+<li>The "BDD Project" concept has been replaced by "Sync Project" or "Project" in short. The Sync Project represents the project that is synchronized by SpecSync with a SpecSync configuration file. The sync project is typically a folder that contains the source documents to be processed (e.g. Feature Files).</li>
+<li>The "Source File" concept (e.g. a file path within a project to be processed) has been replaced by "Source Reference", the "Source File" is a specialization of "Source Reference". </li>
+<li>The "Local Test Case Container" concept (e.g. a Feature File) has been replaced by "Source Document".</li>
+<li>The common term for local test cases (e.g. Scenarios) or local requirements (e.g. a <code>Rule</code> section of a feature file) is now "Local Artifact" and "Local Test Case" and "Local Requirement" are specializations of it.</li>
+<li>The generic term "Resource" has been introduced to represent any remote artifact (e.g. issue, pull request, URL) that can be linked from a local artifact.</li>
+<li>The term "Managed Work Item" has been introduced to represent a remote work item (e.g. Test Case, Requirement) that is synchronized by SpecSync.</li>
+<li>The data structure that represents the synchronization input is renamed to "Artifact Sync Data" from "Test Case Source Data".</li>
+<li>The representation of tests results ("Local Test Run") has been consolidated. The local test runs contain "Local Test Results". The abstraction "Test Definition" has been removed and its details have been merged into "Local Test Result". If the local test result represents a parametrized test execution (e.g. scenario outline example), the concrete arguments are available as "Invocation Arguments".</li>
+<li>The general processing context has been renamed to "Command Context" from "Synchronization Context" and the context specific to synchronization of an artifact is renamed to "Artifact Sync Context" from "Local Test Test Case Context".</li>
+<li>The plugin API can now represent parametrized local test cases, where the parameter values are not known at synchronization time, but the parameter names are known (e.g. when a parametrized coded test receives the parameter values from an external source). The parameter values are provided later when test results are published.</li>
+<li>The test results store all date/time values in <code>DateTimeOffset</code> class to properly represent date and time with time zone information.</li>
+<li>The local test runs can store environment details and the local test results can store step level attachments and categories as well. These are not yet processed by SpecSync but the plugin API supports these.</li>
+</ul>
+<h3 id="bug-fixes-7">Bug Fixes<a class="headerlink" href="#bug-fixes-7" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: Source file filter conditions might not work with mixed path separators (#1528)</li>
+<li>Fixes for earlier previews:<ul>
+<li>Fix: Unhandled error when filter criteria ands with <code>\</code> (#1527)</li>
+<li>Transform underscores in hierarchy wildcard matches to spaces (#1601)</li>
+<li>Allow capturing wildcards from path specifiers (#1599)</li>
+<li>Allow --runComment and  --testResultComment for Jira (#1458)</li>
+<li>Offer 'tag' as remote scope for Jira, use it as default for init (#1281)</li>
+<li>Plugins: Make TestRunTestResult.ExecutionId public (#1609)</li>
+</ul>
+</li>
+</ul>
+<h2 id="1.3.5-2026-12-09">1.3.5 - 2026/12/09<a class="headerlink" href="#1.3.5-2026-12-09" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-7">Improvements<a class="headerlink" href="#improvements-7" title="Permanent link">&para;</a></h3>
+<ul>
+<li>SpecSync Feed: the feed has been improved so that it can show important security-related announcements securely. The info and hint messages of the feed can now be hidden with the new <code>toolSettings/feedMessages</code> setting. See <a href="../features/general-features/specsync-feed/">SpecSync Feed</a> for details. (#1971)</li>
+<li>Every released package contains a Software Bill of Materials (SBOM) in CycloneDX format (<code>specsync.cdx.json</code>). The Docker image also contains the SBOM of its operating system packages (<code>/specsync/os.cdx.json</code>). See <a href="../contact/security/#software-bill-of-materials-sbom">Security</a> for details. (#1970)</li>
+<li>The SHA-256 checksums of the direct download packages and the digest of the Docker image are published on the <a href="../downloads/">Downloads</a> page, so that the downloaded files can be verified. (#1966)</li>
+<li>The direct download packages (.zip files) contain signed binaries. (#1964)</li>
+<li>Disable DTD processing when loading test result files to improve security (#1958)</li>
+<li>Update dependencies that have known security vulnerabilities (#1950)</li>
+<li>Various stability and maintainability improvements (#1948, #1951, #1954, #1955, #1956, #1963, #1967, #1974, #1977)</li>
+</ul>
+<h3 id="bug-fixes-8">Bug fixes<a class="headerlink" href="#bug-fixes-8" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: Error reports are sent even with <code>disableStats</code> set (#1982)</li>
+</ul>
+<h2 id="1.3.4-2025-12-12">1.3.4 - 2025/12/12<a class="headerlink" href="#1.3.4-2025-12-12" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-8">Improvements<a class="headerlink" href="#improvements-8" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Show an error when the configuration requires newer SpecSync version (#1792)</li>
+<li>Detect if a plugin is not compatible with the current SpecSync version (#1522)</li>
+<li>Various stability and maintainability improvements (#1787)</li>
+<li>Support for .NET 10: The <a href="../installation/dotnet-core-tool/">.NET tool installation</a> now works on systems that only have .NET 10.0 SDK. (#1782)</li>
+<li>SpecSync packages are signed with a new code signing certificate as the previous one expired. The new certificate is issued by DigiCert and stored in a HSM. The certificate thumbprint is <code>11fbb9b817a08bef74474f35dc2240d6ff23dc7f</code>. (#1776)</li>
+<li>Allow loading plugins released after 1/11/2025 (using the new code sign certificate) without trust acknowledgment  (#1777)</li>
+<li>Improve grammar of text messages (#1748)</li>
+<li>The direct SpecSync package download URLs have changed and served now from <code>https://content.specsolutions.eu/specsync/release/</code>. The old download URLs are automatically redirected to the new ones. (#1783)</li>
+<li>Support for attachments in NUnit 3 XML result files (#1727)</li>
+<li>Allow specifying the behavior of how the overall outcome of flaky tests (tests that were rerun multiple times and at least one attempt failed) should be calculated. Use <code>publishTestResults/flakyTestOutcome</code> to configure the behavior. (See details in <a href="../features/test-result-publishing-features/publishing-test-result-files/#detecting-test-reruns-and-flaky-tests">Publishing test result files</a> page.) (#1665)</li>
+<li>Reqnroll v3 support (#1643)</li>
+<li>Support for multiple link-on-change setting for requirement customization (#1637)</li>
+<li>Improve Cucumber JSON compatibility for Behave (#1605)</li>
+<li>Cucumber JSON result: Improve detection of base64 embedding data (#1612)</li>
+<li>Cucumber JSON result: Do not treat JSON embeddings as stdout (#1611)</li>
+<li>Various stability and maintainability improvements (#1638)</li>
+</ul>
+<h3 id="plugin-improvements-4">Plugin Improvements<a class="headerlink" href="#plugin-improvements-4" title="Permanent link">&para;</a></h3>
+<ul>
+<li>SpecSync.Plugin.OnlyPublishTestResults v1.1.0: <ul>
+<li>SpecSync.Plugin.OnlyPublishTestResults: Allow extracting ID from core fields like "TestMethod" using regex (#1714)</li>
+</ul>
+</li>
+</ul>
+<h3 id="bug-fixes-9">Bug fixes<a class="headerlink" href="#bug-fixes-9" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: The 'Search for issues using JQL' Jira API has been deprecated (#1741)</li>
+<li>Fix: Duration of Python steps is calculated incorrectly when <code>PythonBehaveJson</code> format is used (#1663)</li>
+<li>Fix: Personal Access Token (PAT) defined in the user-specific configuration file does not get overwritten with <code>--password</code> (#1666)</li>
+<li>Fix: NUnit test parameters might not be recognized correctly with NUnit v4+ (#1644)</li>
+<li>Fix: Unhandled error: "An item with the same key has already been added." in case of duplicated examples column names (#1635)</li>
+<li>Fix: Python Behave: Step error messages are repeated in Jira results when Behave <code>continue_after_failed_step</code> option is enabled and multiple steps fail (#1604)</li>
+</ul>
+<h2 id="v1.3.3-2025-03-12">v1.3.3 - 2025/03/12<a class="headerlink" href="#v1.3.3-2025-03-12" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-9">Improvements<a class="headerlink" href="#improvements-9" title="Permanent link">&para;</a></h3>
+<ul>
+<li>The files and folders are processed in a usual file processing order (folders first, underscore has priority) (#1275)</li>
+<li><code>MarkdownToHtml</code> value loader that can be used to <a href="../features/push-features/update-test-case-fields/">update custom fields</a> from Markdown source (e.g. feature description). Usage: <code>{feature-description:MarkdownToHtml}</code> or <code>{{!MarkdownToHtml}}A *Markdown* feature description: {feature-description}</code>. The relevant <a href="https://github.com/xoofx/markdig/tree/master/src/Markdig.Tests/Specs">Markdown extras from Markdig</a> can be also used. (#1277)</li>
+<li>Support for Scenario Outline parameter values in Behave test results (#1293)</li>
+<li>Support for processing JUnit XML TestCase Properties (#1355)</li>
+<li>Include app version in log file (#1314)</li>
+<li>Improve error messages for filter condition errors (E1051) when used for file path filtering (#1290)</li>
+<li>Improve handling invalid credentials from user config (#1285)</li>
+<li>Support for .NET 9: The <a href="../installation/dotnet-core-tool/">.NET tool installation</a> now works on systems that only have .NET 9.0 SDK. (#1239)</li>
+<li>Support for establishing non-tracked links via <code>synchronization/links[]/disableTracking</code> setting. With that you can disable automatic removal of links when the corresponding tag has been deleted.  (#1370)</li>
+<li>Force processing removals of local test cases on filter with <code>toolSettings/forceProcessingRemovalsOnFilter</code>. (#1373)</li>
+<li>Update dependencies to address known vulnerabilities (#1375)</li>
+<li>Support for Cucumber messages <code>.ndjson</code> result files. Use <code>-f cucumberMessagesNdjson</code> to load result from this files. (#351, #1509)</li>
+<li>Allow publishing test results even if no matching results found. To enable this feature set <code>publishTestResults/publishEmptyResults</code> to <code>true</code> in the configuration. (#1345)</li>
+<li>Improve logging of Jira file uploads (#1383)</li>
+<li>Various stability and maintainability improvements (#1359, #1318, #1319, #1375, #1369)</li>
+</ul>
+<h3 id="bug-fixes-10">Bug fixes<a class="headerlink" href="#bug-fixes-10" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: Unhandled exception (NullReferenceException) during synchronization of scenarios (#1366)</li>
+<li>Fix: The "Processing [file]" heading is displayed twice in log (#1361)</li>
+<li>Fix: Scenario outline test results are not published with Reqnroll 2.1 and MsTest (#1466)</li>
+<li>Fix: The "removed" Test Cases are not included in the sync summary line (#1330)</li>
+<li>Fix: Plugin versions are displayed with commit info (#1333)</li>
+<li>Fix: Source file filtering does not work on Windows when <code>*</code> or <code>.</code> is used after backslash (e.g. <code>$sourceFile ~ Features\*.feature</code>) (#1371)</li>
+<li>Fix: Unhandled error when scenario outline examples does not have a table (#1483)</li>
+</ul>
+<h3 id="new-plugins">New Plugins<a class="headerlink" href="#new-plugins" title="Permanent link">&para;</a></h3>
+<p>See all plugins available on nuget.org in the <a href="../features/plugin-list/">plugin list</a></p>
+<ul>
+<li><strong>SpecSync.Plugin.OnlyPublishTestResults</strong>: This plugin can be used in cases when you would like to publish test results with SpecSync for Test Cases that were not synchronized by SpecSync, but created manually or with other tools. See <a href="https://github.com/specsolutions/specsync-plugins/tree/main/only-publish-test-results-plugin">plugin GitHub repository</a> (#1360)</li>
+</ul>
+<h3 id="plugin-improvements-5">Plugin Improvements<a class="headerlink" href="#plugin-improvements-5" title="Permanent link">&para;</a></h3>
+<ul>
+<li>SpecSync.Plugin.GenericTestResultMatcher v1.2.0 (since v1.1.0): <ul>
+<li>Allow matching standard console output (StdOut) by general matcher plugin (#1286)</li>
+<li>Match for test result properties and allow using {test-case-id} placeholder (#1356)</li>
+</ul>
+</li>
+<li>SpecSync.Plugin.ExcelTestSource v1.1.0: <ul>
+<li>allow defining first step in test case row, improve flexibility, allow id prefix (#1342)</li>
+<li>make column names parametrizable (#1341)</li>
+</ul>
+</li>
+<li>SpecSync.Plugin.ExcelTestResults v1.3.0 (since v1.0.0): <ul>
+<li>If ID matches, should not try matching other fields (#1362)</li>
+<li>Support for custom outcome values (#1348)</li>
+<li>Support for non-Gherkin test source (#1347)</li>
+<li>Treat empty outcome as "NotExecuted" (#1346)</li>
+<li>Support ID prefix (#1338)</li>
+<li>Fix: ID values formatted as number are not supported (#1337)</li>
+<li>Skip rows without identifier (#1336)</li>
+<li>Test result format error &amp; parameter errors are reported incorrectly (#1335)</li>
+<li>Fix: Error loading ExcelTestResults plugin (#1332)</li>
+</ul>
+</li>
+</ul>
+<h2 id="v1.3.2-2024-03-06">v1.3.2 - 2024/03/06<a class="headerlink" href="#v1.3.2-2024-03-06" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-10">Improvements<a class="headerlink" href="#improvements-10" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Support for <a href="https://reqnroll.net">Reqnroll</a>, a fork &amp; reboot of the SpecFlow project (#1272)</li>
+<li>Allow specifying authentication method explicitly in configuration (#1265)</li>
+<li>Display a note in the verbose log if an environment variable was resolved to empty because it did not exist (#1270)</li>
+<li>Allow using <code>{env:ENV_VAR}</code> placeholders in authentication related configuration settings (#1269)</li>
+<li>Various stability and maintainability improvements (#1252, #1254, #1256, #1255)</li>
+</ul>
+<h2 id="v1.3.1-2023-12-05">v1.3.1 - 2023/12/05<a class="headerlink" href="#v1.3.1-2023-12-05" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-11">Improvements<a class="headerlink" href="#improvements-11" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Support for .NET 8: The <a href="../installation/dotnet-core-tool/">.NET tool installation</a> now works on systems that only have .NET 8.0 SDK. (#1239)</li>
+<li>Warning when SpecSync is used with .NET Core 3.1 (#1243)</li>
+<li>NUnit Plugin v1.0.2: Allow loading NUnit XML (v2, v3) test result files (#1232)</li>
+<li>Support for step-level results with Python Behave XML result files (#1226)</li>
+<li>Various stability and maintainability improvements (#1224, #1230, #1240, #1242)</li>
+</ul>
+<h3 id="bug-fixes-11">Bug fixes<a class="headerlink" href="#bug-fixes-11" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: xUnit test result loading error for wider scenario outline examples tables when using xunit.runner.visualstudio v2.5 (#1236)</li>
+<li>Fix: Configuration load error: "Unable to find a constructor to use for type SpecSync.Configuration.ConfigurationWarning" when <code>--configOverride</code> is used (#1238)</li>
+<li>Fix: NUnit Plugin: NullReferenceException when loading NUnit XML v3 result files (#1231)</li>
+<li>Fix: Test result files are processed multiple times with --configOverride, --testRunSetting or --testResultSetting command line options used (#1247)</li>
+<li>Fix: Jira.ZephyrScale: publishing multiple test executions for the same test might fail with attachment error E0018 (#1248)</li>
+<li>Fix: Jira.ZephyrScale: error when result attachment is published for a non-existing iteration instead of warning (#1249)</li>
+</ul>
+<h2 id="v1.3.0-2023-03-01">v1.3.0 - 2023/03/01<a class="headerlink" href="#v1.3.0-2023-03-01" title="Permanent link">&para;</a></h2>
+<h3 id="new-features-1">New features<a class="headerlink" href="#new-features-1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Zephyr Scale: Support for setting version &amp; iteration field on test results (#1223)</li>
+<li>Interactive conflict resolution when both the local and the remote test case has changed. The change provides an improved resolution for pull and the interactive resolution can also be used (optionally) for push. You can configure the conflict resolution method separately for push and pull and you can choose from methods: <code>forceOverride</code>, <code>interactive</code>, <code>error</code>, <code>skip</code>, <code>ignore</code>. Choosing for the <code>error</code> method can be also used to get notified about conflicting changes on the server. With the <code>--force</code> command line option, the changes can be overridden independently of the configured method. See <a href="../features/common-synchronization-features/synchronization-conflict-resolution/">Synchronization conflict resolution</a> for details. (#613)</li>
+<li>Additional template placeholders for accessing remote server related settings (<code>{remote-project-url}</code>, <code>{remote-server-url}</code>, <code>{remote-project-name}</code>). See full list of available placeholders in the <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-fieldupdates/#update-placeholders">field updates reference</a>. (#1024)</li>
+<li>Local test case conditions can be filtered for test name using <code>$name = 'My scenario'</code> syntax. The name filter can be combined with tag or source file filter as well, e.g. <code>$sourceFile ~ **/Addition.feature and $name = 'Basic addition'</code> This applies to all <code>condition</code> configuration settings and can also be used with the <code>-tagFilter</code> command line option. See all possibilities for local test case conditions in the <a href="../features/general-features/local-test-case-conditions/">feature description</a>. (#1025)</li>
+<li>Introducing the generic <code>--filter</code> command line option that can be used to filter for both tags, names and source files. E.g. <code>--filter '@basic and $sourceFile ~ **/Addition.feature and $name = "Basic addition"'</code>.</li>
+<li>Allow not synchronizing Test Case title. See <a href="../features/push-features/customization-do-not-synchronize-title/">Customization: Do not synchronize title</a> for details. (#1081)</li>
+<li>Errors are reported with an error ID that can be shared with support and used to search solutions in the documentation (#1082)</li>
+<li>SpecSync Feed: SpecSync can load and display important service outages, hints and tips (#1037)</li>
+</ul>
+<h3 id="new-plugins-1">New Plugins<a class="headerlink" href="#new-plugins-1" title="Permanent link">&para;</a></h3>
+<p>See all plugins available on nuget.org in the <a href="../features/plugin-list/">plugin list</a></p>
+<ul>
+<li><strong>SpecSync.Plugin.PostmanTestSource</strong>: This plugin can be used to synchronize a tests from a <a href="https://www.postman.com/">Postman</a> collection and publish results executed with Newman. See <a href="../important-concepts/using-specsync-with-postman/">related guide</a> and the <a href="https://github.com/specsolutions/specsync-plugins/tree/main/postman-test-source-plugin">plugin GitHub repository</a> (#1032, #1079)</li>
+<li><strong>SpecSync.Plugin.TestNGTestSource</strong>: This plugin can be used to synchronize Java TestNG test methods and publish test result files. See <a href="../important-concepts/using-specsync-with-testng/">related guide</a> and the <a href="https://github.com/specsolutions/specsync-plugins/tree/main/testng-test-source-plugin">plugin GitHub repository</a> (#1143)</li>
+</ul>
+<h3 id="improvements-12">Improvements<a class="headerlink" href="#improvements-12" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Zephyr Scale: Support for step-level attachments in test results (#1207)</li>
+<li>Display unique ID for warnings. Now all warnings can be better identified with a code, like <code>W5133</code>. The next major release (v3.5) will provide further features for fine-grain handling of warnings. (#1210)</li>
+<li>Reminder of using preview release that is released more than 90 days ago. Do not allow using preview releases released more than 180 days ago. (#1202)</li>
+<li>Support "Ignore non-supported local tags customization" for pull. The not supported tags are not removed. (#1107)</li>
+<li>List test case synchronization errors at the end, like warnings (#1086)</li>
+<li>Report output warnings and errors in a way that is recognized by Azure DevOps pipeline as error/warning (#1039)</li>
+<li>Improvements for plugin development:<ul>
+<li>Allow plugin Test Result Loaders to set DataRow on the test result (#1209)</li>
+<li>Base classes for REST API connections (#1017, #1023)</li>
+<li>More flexibility for JUnitXml parsers (#1018, #1031)</li>
+<li>More flexibility for JsonFileWriter (#1019)</li>
+<li>Allow registering value loaders (#1020)</li>
+<li>Allow deserializing parameters (#1021)</li>
+</ul>
+</li>
+<li>Better error messages for errors reported as "unhandled" (#1149, #1155, #1152, #1157, #1151, #1154, #1153, #1156)</li>
+<li>Various stability and maintainability improvements (#995, #1000, #1013, #1033, #1035, #1089, #1078, #1067, #1040, #1159, #1148, #1147, #1140, #1204, #1211, #1170, #1172, #1206, #1215, #1206, #1215)</li>
+</ul>
+<h3 id="bug-fixes-12">Bug fixes<a class="headerlink" href="#bug-fixes-12" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: Zephyr Scale: JsonSerializationException with Jira Zephyr Scale version 9.15.3</li>
+<li>Fix: Jira TCM Customization: Test case links might be removed (#1218)</li>
+<li>Fix: Jira TCM Customization: Jira Test Case might not be updated when scenario changed (#1217)</li>
+<li>Fix: NUnit v2 XML test result "Failure" is not recognized (#1001)</li>
+<li>Fix: Using tags with different casing might cause unnecessary updates (#936)</li>
+<li>Fix: Config source types might be calculated incorrectly (#1015)</li>
+<li>Fix: PyTest: Incorrect outcome published for dynamically skipped tests (#1027)</li>
+<li>Fix: The error message does not contain the file name if test results are specified with a folder name, the format is not specified and there is a non-TRX file in the folder (#1070)</li>
+<li>Fix: Improve error handling of various unhandled errors (#1085)</li>
+<li>Fix: Not supported local tags are removed during pull if they are used in fieldUpdates (#1119)</li>
+<li>Fix: Pull removes tags that have been handled by field updates (#1111)</li>
+<li>Fix: IndexOutOfRangeException when Scenario Outline is pulled without data iterations (#1120)</li>
+<li>Fix: JUnitXml: Test Cases (represented as <code>&lt;testsuite&gt;</code>) with failing steps (represented as <code>&lt;testcase&gt;</code>) should be treated as failed, even if the last one passed (#1083)</li>
+<li>Fix: Unhandled error when Gherkin file contains comments in description (#1157)</li>
+</ul>
+<h2 id="v1.2.0-2023-03-01">v1.2.0 - 2023/03/01<a class="headerlink" href="#v1.2.0-2023-03-01" title="Permanent link">&para;</a></h2>
+<h3 id="new-features-2">New features<a class="headerlink" href="#new-features-2" title="Permanent link">&para;</a></h3>
+<ul>
+<li>In all expressions where you can specify a local test case condition (<code>synchronization/fieldUpdates[]/condition</code>, <code>synchronization/fieldUpdates[]/conditionalValue/*</code>), you can now also specify source file path conditions as well using the <code>$sourceFile ~ path/**/myfeature.feature</code> format. E.g. the following expression selects scenarios that are tagged with <code>@important</code> and are in the <code>pricing</code> folder or any sub-folders below: <code>@important and $sourceFile ~ pricing/</code>. See <a href="../features/general-features/local-test-case-conditions/">Local test case conditions</a> for details. (#878)</li>
+<li>SpecSync plugins can now be loaded from NuGet packages that are distributed through nuget.org, custom NuGet feeds or from local folders. See <a href="../features/general-features/specsync-plugins/">SpecSync plugin documentation</a> for examples and further details. There is also a <a href="../features/plugin-list/">list of plugins</a> available on nuget.org. (#814)</li>
+<li>Allow skip publishing test results for local test cases using the <code>--tagFilter</code> and <code>--sourceFileFilter</code> options. (#853)</li>
+<li>Support Cucumber Java Surefire XML report (#795)</li>
+<li>Support for SpecFlow v4.0 (#901)</li>
+<li>Support for .NET 7: The <a href="../installation/dotnet-core-tool/">.NET tool installation</a> now works on systems that only have .NET 7.0 SDK. (#868)</li>
+</ul>
+<h3 id="new-plugins-2">New Plugins<a class="headerlink" href="#new-plugins-2" title="Permanent link">&para;</a></h3>
+<p>See all plugins available on nuget.org in the <a href="../features/plugin-list/">plugin list</a></p>
+<ul>
+<li><strong>SpecSync.Plugin.ScenarioOutlinePerExamplesTestCase</strong>: Plugin that synchronizes scenario outline examples blocks as individual test cases. See plugin details and usage <a href="https://github.com/specsolutions/specsync-plugins/tree/main/scenario-outline-per-exampes-test-case-plugin">in the SpecSync plugins GitHub repository</a> (#718)</li>
+<li><strong>SpecSync.Plugin.ExcelTestSource</strong>: This plugin can be used to synchronize a local test cases from Excel file using the format that Azure DevOps uses when you export Test Cases to CSV. See plugin details and usage <a href="https://github.com/specsolutions/specsync-plugins/tree/main/excel-test-source-plugin">in the SpecSync plugins GitHub repository</a></li>
+<li><strong>SpecSync.Plugin.MsTestTestSource</strong>: Allows synchronizing "C# MsTest Tests" and publish results from TRX result files. See plugin details and usage <a href="https://github.com/specsolutions/specsync-plugins/tree/main/mstest-test-source-plugin">in the SpecSync plugins GitHub repository</a></li>
+<li><strong>SpecSync.Plugin.NUnitTestSource</strong>: Allows synchronizing "C# NUNit Tests" and publish results from TRX result files. See plugin details and usage <a href="https://github.com/specsolutions/specsync-plugins/tree/main/nunit-test-source-plugin">in the SpecSync plugins GitHub repository</a> (#962)</li>
+<li><strong>SpecSync.Plugin.GenericTestResultMatcher</strong>: A SpecSync plugin that can be used to override test result matching rules. See plugin details and usage <a href="https://github.com/specsolutions/specsync-plugins/tree/main/generic-test-result-matcher-plugin">in the SpecSync plugins GitHub repository</a></li>
+</ul>
+<h3 id="deprecation-notices-1">Deprecation notices<a class="headerlink" href="#deprecation-notices-1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>The configuration setting <code>publishTestResults/ignoreNotExecutedTests</code> has been deprecated as ignoring test results with not executed outcome is the default now. (In order to force including them, the <code>publishTestResults/includeNotExecutedTests</code> setting can be used.) (#894)</li>
+<li>The configuration settings <code>local/featureFileSource/type</code>, <code>local/featureFileSource/filePath</code> and <code>local/featureFileSource/folder</code> are moved to the <code>local</code> group and renamed to <code>local/projectType</code>, <code>local/projectFilePath</code>, <code>local/folder</code>. The old settings work, but show a warning. (#873)</li>
+<li>The .NET 5 framework is out of support and will not receive security updates in the future (see https://aka.ms/dotnet-core-support). SpecSync versions released after 31/3/2023 will not run with .NET 5. Please use SpecSync with .NET 6 or any of the other supported platforms. (#919)</li>
+<li>The configuration setting <code>synchronization/link[]/targetWorkItemType</code> has been renamed to <code>synchronization/link[]/targetType</code> and SpecSync now verifies if a valid issue type has been specified when linking. The old setting works, but shows a warning. The additional verification is performed even if the old setting was used. (#822)</li>
+<li>The configuration setting <code>customizations/synchronizeLinkedArtifactTitles/linkLabelSeparator</code> has been moved to <code>synchronization/linkLabelSeparator</code>. The old settings work, but show a warning. (#850)</li>
+</ul>
+<h3 id="breaking-changes">Breaking changes<a class="headerlink" href="#breaking-changes" title="Permanent link">&para;</a></h3>
+<ul>
+<li>The test results with not executed outcome are not published by default. In order to force including them (the earlier behavior), the <code>publishTestResults/includeNotExecutedTests</code> setting can be used. (#894)</li>
+<li>The default link-label separator has been changed from <code>:</code> to <code>;</code>. To continue using <code>:</code> as link label separator, please set <code>synchronization/linkLabelSeparator</code>. (#861)</li>
+<li>The tag prefixes specified in <code>synchronization/links[]/tagPrefix</code> are ensured to contain only word characters (letters, numbers, underscore, dash). (#849, #930)</li>
+<li>Tag predicates in local test case conditions must start with '@'. Earlier tag predicates were also accepted, but from this version the <code>@</code> has to be used, even if the local test case does not use this prefix for tags. (#877)</li>
+<li>The value specified as <code>synchronization/link[]/targetWorkItemType</code> (now renamed to <code>synchronization/link[]/targetType</code>) is used now to verify if the type of the linked issue. The verification is performed when establishing new links. To disable the verification and allow linking any issue types please remove this setting. (#822)</li>
+<li>The "pull" command now adds and removes local test case tags based on the links of the Test Case. (#863)</li>
+</ul>
+<h3 id="improvements-13">Improvements<a class="headerlink" href="#improvements-13" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Allow newline (<code>{br}</code>) and environment variable (<code>{env:MY_ENV}</code>) placeholders in run/result parameters (#957)</li>
+<li>Handle TAB characters for C# test sources (#950)</li>
+<li>No harmful change should be performed when the license file is not specified, but the number of scenarios exceed the free license limit (#944)</li>
+<li>Use provided file name for Cucumber JSON attachments (#960)</li>
+<li>Include suite name in the "unable to create suite" error message. (#933)</li>
+<li>The user-specific configuration file got a separate JSON schema: <code>https://schemas.specsolutions.eu/specsync-user-config-latest.json</code> (#859)</li>
+<li>The type of the linked issues can be restricted using the <code>synchronization/link[]/targetType</code> or the <code>customizations/linkOnChange/links[]/targetType</code> configuration settings. (#822, #867, #866)</li>
+<li>Filter, scope and other conditions are satisfied if there is at least one scenario outline examples that satisfies the condition. (#717)</li>
+<li>Improve performance of filtered / scoped command executions (#856)</li>
+<li>Detecting non-interactive user session for operations require user input and automatically cancel to avoid blocking process (#891)</li>
+<li>Improved publish-test-results reporting (#915)</li>
+<li>The test results with not executed outcome (<code>NotExecuted</code>, <code>NotApplicable</code>, <code>NotRunnable</code>, <code>NotImpacted</code>) are not published by default as they might hide earlier results of the Test Case. In order to force including them, the <code>publishTestResults/includeNotExecutedTests</code> setting can be used. (#894, #893)</li>
+<li>The product name (SpecSync for Azure DevOps or SpecSync for Jira) is visible in the license file when opened in a text editor. (#876)</li>
+<li>SpecSync NuGet packages are signed with Code Signing Certificate of Spec Solutions Kft., thumbprint: dd5e69f05ef38c016508380ca0d2294dbbe1ba69 (#882)</li>
+<li>JiraTCM: Perform temporary change for the summary field to be able to track local hash when only relations changed (#676)</li>
+<li>Improve error message for unknown file source (#977)</li>
+<li>Detect Base64 text embeddings in CucumberJson results (#991)</li>
+<li>Various stability and maintainability improvements (#691, #973, #955, #942, #911, #837, #808, #898, #880, #874, #887, #981, #982, #995, #981, #982)</li>
+</ul>
+<h3 id="bug-fixes-13">Bug fixes<a class="headerlink" href="#bug-fixes-13" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: Environment variables are not allowed anymore for local/featureFileSource/filePath and local/featureFileSource/folder (#947)</li>
+<li>Fix: Text file attachments ("text/plain" mime type) are included in STDOUT instead of publishing as attachment with Cucumber JSON format (Cypress) (#959)</li>
+<li>Fix: Attachments from before/after hooks are not published with Cypress (#958)</li>
+<li>Fix: Incorrect Gherkin might be produced when Test Case step action or expected result field contains multiple lines (#923)</li>
+<li>Fix: Custom field with value <code>null</code> is overridden unnecessarily to '' (#934)</li>
+<li>Fix: Test Case might be updated always although it is up-to-date (#935)</li>
+<li>Fix: Wait on stats calls block execution (#914)</li>
+<li>Fix: Plugins cannot be loaded with console app (#910)</li>
+<li>Fix: File paths in tags are not normalized on Linux and macOS (#912)</li>
+<li>Fix: Different hash is calculated when running on Windows or macOS/Linux causing unnecessary updates (#881)</li>
+<li>Fix: Plugins might be reported twice (#864)</li>
+<li>Fix: Scenario test results of pytest-playwright are not found (#917)</li>
+<li>Fix: Cucumber JUnit XML report does not find additional scenario outline examples with recent Cucumber version (#796)</li>
+<li>Fix: Cucumber JSON scenario outline results are incorrectly detected as re-runs (#904)</li>
+<li>Fix: Cucumber test results might not be detected when scenario outline placeholder is used in the title (#472)</li>
+<li>Fix: Configuration files are reported twice when configOverride is used (#890)</li>
+<li>Fix: SpecSync might ask for password when version command is used (#848)</li>
+<li>Fix: SpecSync Plugins: <code>NoKeywordParser</code> produces invalid TestSourceData (#791)</li>
+<li>Fix: TRX test attachments are not found when test execution has been performed on a different OS than the publishing (#984)</li>
+<li>Fix: Gherkin comments are not allowed in description (#978)</li>
+<li>Fix: Unhandled error when Scenario Outline examples list contains column multiple times (#996)</li>
+<li>Fix: Using tags with different casing might cause unnecessary updates (#936)</li>
+<li>Fix: TRX test attachments are not found when test execution has been performed on a different OS than the publishing (#984)</li>
+</ul>
+<h2 id="v1.1.1-2022-11-14">v1.1.1 - 2022/11/14<a class="headerlink" href="#v1.1.1-2022-11-14" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-14">Improvements<a class="headerlink" href="#improvements-14" title="Permanent link">&para;</a></h3>
+<ul>
+<li>The SpecSync Docker images are now based on the <code>ubuntu:22.04</code> image and the Linux binaries are compatible with Ubuntu 22.04 and do not depend on the ICU packages. (#696)</li>
+</ul>
+<h3 id="bug-fixes-14">Bug Fixes<a class="headerlink" href="#bug-fixes-14" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Fix: Cannot authenticate to Jira server with Personal Access Token (PAT) (#858)</li>
+<li>Fix: SpecSync version command shows missing config error when there is no configuration file (#860)</li>
+</ul>
+<h2 id="v1.1.0-2022-10-31">v1.1.0 - 2022/10/31<a class="headerlink" href="#v1.1.0-2022-10-31" title="Permanent link">&para;</a></h2>
+<h3 id="new-features-3">New features<a class="headerlink" href="#new-features-3" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Support for Jira Server/Data Center - SpecSync can now also be used for Server or Data Center installation of Jira with the <a href="../important-concepts/jira-test-case-management-solutions/"><em>Jira TCM Customization</em></a> solution.</li>
+<li>Support for Zephyr Scale on Jira Server/Data Center - The support requires minimal configuration and supports both Test Case synchronization (push, pull) and test result publishing. (#767, #774)</li>
+<li>Support updating Test Case fields that are not updated automatically by SpecSync using the <a href="../reference/configuration/configuration-synchronization/configuration-synchronization-fieldupdates/"><code>fieldUpdates</code> configuration</a>. See <a href="../features/push-features/update-test-case-fields/">feature description</a> for details. (#737)</li>
+</ul>
+<h3 id="breaking-changes-1">Breaking changes<a class="headerlink" href="#breaking-changes-1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>In the <a href="../reference/configuration/configuration-remote/"><code>remote</code> configuration section</a> the server access has to be specified with a separate <code>serverUrl</code> and <code>project</code> setting instead of a single <code>projectUrl</code>. The <code>projectUrl</code> setting is deprecated but still accepted by SpecSync. </li>
+</ul>
+<h2 id="v1-0-0">v1.0.1 - 2022/04/05<a class="headerlink" href="#v1-0-0" title="Permanent link">&para;</a></h2>
+<p>Initial version supporting Jira Test Case management.</p>
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../important-concepts/migrating-from-specsync-v3-to-v5/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Migrating from SpecSync v1 to v5">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Migrating from SpecSync v1 to v5
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../roadmap/" class="md-footer__link md-footer__link--next" aria-label="Next: Release Model and Roadmap">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Release Model and Roadmap
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; Spec Solutions &ndash; <a href="#__consent">Change cookie settings</a>
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+      <div class="md-consent" data-md-component="consent" id="__consent" hidden>
+        <div class="md-consent__overlay"></div>
+        <aside class="md-consent__inner">
+          <form class="md-consent__form md-grid md-typeset" name="consent">
+            <h4>Cookies</h4>
+<p>We would like to use Google Analytics to see which pages of the documentation are useful. It is loaded only if you accept it. You can change your choice at any time with the link at the bottom of the page.</p>
+<input type="checkbox" name="analytics" hidden>
+<div class="md-consent__controls">
+  <button type="submit" class="md-button md-button--primary" onclick="this.form.elements.analytics.checked = true">Accept</button>
+  <button type="reset" class="md-button md-button--primary">Reject</button>
+</div>
+          </form>
+        </aside>
+      </div>
+      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout((function(){document.querySelector("[data-md-component=consent]").hidden=!1}),250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,(function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map((function(e){return[e,!0]})))),location.hash="",location.reload()}))</script>
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["content.code.copy","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.path","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      
+      
+        <script src="../assets/theme/product-switch.js"></script>
+      
+    
+  </body>
+</html>
