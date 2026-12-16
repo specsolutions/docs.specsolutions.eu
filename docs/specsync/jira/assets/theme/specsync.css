@@ -167,5 +167,12 @@ a.ss-product-toggle__item:focus {
   .md-path__item { white-space: nowrap; }
 }
 
+/* Touch screens: no "link to this section" sign (¶) after the headings. It is meant for hovering, and
+   would stay visible after a tap. The address bar follows the current section anyway.
+   (Both conditions, because some phones report that they can hover.) */
+@media (hover: none), (pointer: coarse) {
+  .md-typeset .headerlink { display: none; }
+}
+
 /* Cookie consent: the page stays readable until the visitor chooses (the theme blurs it). */
 .md-consent__overlay { display: none; }
