@@ -152,5 +152,20 @@ a.ss-product-toggle__item:focus {
   background-color: var(--md-accent-fg-color);
 }
 
+.ss-short { display: none; }
+
+/* Phones: short texts in the header (title, product names), and the path starts below the start page
+   (its long title would wrap into many lines). */
+@media screen and (max-width: 44.9844em) {
+  .ss-product-toggle { margin: 0 0.1rem; }
+  .ss-product-toggle__item { padding: 0.4rem 0.45rem; }
+  .ss-long { display: none; }
+  .ss-short { display: inline; }
+  .md-path { scrollbar-width: none; } /* it would cover the text; the path can still be swiped */
+  .md-path__item:first-child:not(:only-child) { display: none; }
+  .md-path__item:nth-child(2)::before { display: none; }
+  .md-path__item { white-space: nowrap; }
+}
+
 /* Cookie consent: the page stays readable until the visitor chooses (the theme blurs it). */
 .md-consent__overlay { display: none; }
